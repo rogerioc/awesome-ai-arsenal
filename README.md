@@ -2,12 +2,12 @@
 
 # ⚡ Awesome AI & Open Source Arsenal
 
-> Uma curadoria definitiva com **498 ferramentas e repositórios open-source de ponta** para IA, desenvolvimento, automação, cibersegurança e self-hosting.
+> Uma curadoria definitiva com **511 ferramentas e repositórios open-source de ponta** para IA, desenvolvimento, automação, cibersegurança e self-hosting.
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![GitHub Stars](https://img.shields.io/github/stars/rogerioc/awesome-ai-arsenal?style=flat&logo=github&color=gold)](https://github.com/rogerioc/awesome-ai-arsenal/stargazers)
 [![Last Commit](https://img.shields.io/github/last-commit/rogerioc/awesome-ai-arsenal?style=flat&logo=git&color=brightgreen)](https://github.com/rogerioc/awesome-ai-arsenal/commits/main)
-[![Arsenal](https://img.shields.io/badge/Arsenal-498%20Projetos-8A2BE2)](#-categorias)
+[![Arsenal](https://img.shields.io/badge/Arsenal-511%20Projetos-8A2BE2)](#-categorias)
 [![Status](https://img.shields.io/badge/Curadoria-100%25%20Auditada-blue?logo=checkmarx)](#-guia-rápido-por-tarefa-quick-lookup-for-agents--devs)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
@@ -129,6 +129,7 @@
 | **OpenCode** | [anomalyco/opencode](https://github.com/anomalyco/opencode) | Assistente e agente de código open-source operando diretamente no terminal, projetado para automação de tarefas de desenvolvimento, refatoração e execução paralela de comandos. |
 | **OpenCode Manager** | [chriswritescode-dev/opencode-manager](https://github.com/chriswritescode-dev/opencode-manager) | Centro de comando auto-hospedado para OpenCode: sessões, git, terminal e agendamentos via web. |
 | **OpenDots** | [CopilotKit/opendots](https://github.com/CopilotKit/opendots) | Espaço de trabalho para colegas de equipe de IA colaborativos e autônomos que operam 24/7 atendendo chamadas de voz, trocando mensagens de texto e executando ações em canais do Slack. |
+| **opengame** | [nexu-io/opengame](https://github.com/nexu-io/opengame) | The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more). |
 | **OpenHands** | [All-Hands-AI/OpenHands](https://github.com/All-Hands-AI/OpenHands) | Plataforma open-source de agentes autônomos para desenvolvimento de software (antigo OpenDevin). |
 | **OpenMAIC** | [THU-MAIC/OpenMAIC](https://github.com/THU-MAIC/OpenMAIC) | Open Multi-Agent Interactive Classroom: ecossistema imersivo de aprendizado e colaboração com múltiplos agentes. |
 | **OpenMausBot** | [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot) | Alternativa open-source ao Grok Bot e agentes com máquina virtual e ambiente interativo integrado. |
@@ -175,6 +176,7 @@
 | **LitServe** | [Lightning-AI/LitServe](https://github.com/Lightning-AI/LitServe) | A minimal Python framework for building custom AI inference servers with full control over logic, batching, and scaling. |
 | **magnitude** | [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | Motor de inferência open-source com autotuning de kernels no seu hardware, até 2x mais rápido que Ollama. |
 | **Manacá 1B Base** | [Instituto-IA-LNCC/manaca-1b-base](https://github.com/Instituto-IA-LNCC/manaca-1b-base) | Modelo de linguagem de 1 bilhão de parâmetros treinado pelo LNCC com foco em língua portuguesa. |
+| **minimind** | [jingyaogong/minimind](https://github.com/jingyaogong/minimind) | 🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours. |
 | **ML Road** | [yanshengjia/ml-road](https://github.com/yanshengjia/ml-road) | Roadmap estruturado de estudos e repositório de recursos essenciais para formação em Machine Learning e IA. |
 | **Ollama** | [ollama/ollama](https://github.com/ollama/ollama) | Padrão da indústria para baixar e rodar modelos locais (Llama 3, DeepSeek, Mistral, Qwen). |
 | **OmniRoute** | [diegosouzapw/OmniRoute](https://github.com/diegosouzapw/OmniRoute) | Gateway de IA unificado que conecta 350+ provedores e faz fallback inteligente de cotas e erros. |
@@ -215,14 +217,18 @@
 | **gods-eye-view** | [bilawalsidhu/gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view) | Simulador de satélite espião em 3D no navegador com visualização e tracking de dados geoespaciais em tempo real. |
 | **idol-sdk** | [speridlabs/idol-sdk](https://github.com/speridlabs/idol-sdk) | Idol: a single image to 3D Gaussians. Inference SDK and demo. |
 | **img2threejs** | [img2threejs/img2threejs](https://github.com/img2threejs/img2threejs) | Rebuild the object in a reference image as a code-only, procedural Three.js model. |
+| **JoltPhysics** | [jrouwe/JoltPhysics](https://github.com/jrouwe/JoltPhysics) | A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West and Death Stranding 2. |
 | **LivePortrait** | [KwaiVGI/LivePortrait](https://github.com/KwaiVGI/LivePortrait) | Anima retratos e fotos estáticas reproduzindo expressões faciais e movimentos de vídeo de referência. |
 | **mediapipe** | [google-ai-edge/mediapipe](https://github.com/google-ai-edge/mediapipe) | Soluções de ML da Google para visão computacional em tempo real: pose, rastreamento facial e mãos. |
+| **meshoptimizer** | [zeux/meshoptimizer](https://github.com/zeux/meshoptimizer) | Mesh optimization library that makes meshes smaller and faster to render |
 | **mmpose** | [open-mmlab/mmpose](https://github.com/open-mmlab/mmpose) | Toolbox avançada da OpenMMLab para estimativa de pose 2D e 3D humana e de objetos. |
 | **openvdb** | [AcademySoftwareFoundation/openvdb](https://github.com/AcademySoftwareFoundation/openvdb) | Padrão da indústria cinematográfica da Academy para armazenamento e manipulação eficiente de dados volumétricos e simulações 3D. |
 | **Pixel-art Gaussian Splat** | [cobanov/pixelart-gaussiansplat](https://github.com/cobanov/pixelart-gaussiansplat) | Visualizador e conversor de modelos 3D para Gaussian Splatting em estética pixel-art diretamente no navegador com Three.js. |
+| **recastnavigation** | [recastnavigation/recastnavigation](https://github.com/recastnavigation/recastnavigation) | Industry-standard navigation-mesh toolset for games |
 | **RuView** | [ruvnet/RuView](https://github.com/ruvnet/RuView) | Transforma sinais Wi-Fi em inteligência espacial em tempo real, presença e monitoramento sem câmeras. |
 | **SadTalker** | [OpenTalker/SadTalker](https://github.com/OpenTalker/SadTalker) | Produz vídeos de cabeças falantes (Talking Heads) a partir de uma foto e um áudio de voz. |
 | **spritefusion-sprite-normals** | [Hugo-Dz/spritefusion-sprite-normals](https://github.com/Hugo-Dz/spritefusion-sprite-normals) | Ferramenta em Rust para geração automática de normal maps com iluminação dinâmica para sprites 2D e spritesheets de jogos. |
+| **Terrain3D** | [TokisanGames/Terrain3D](https://github.com/TokisanGames/Terrain3D) | A high performance, editable terrain system for Godot 4. |
 | **tfjs-models** | [tensorflow/tfjs-models](https://github.com/tensorflow/tfjs-models) | Modelos pré-treinados de visão computacional e pose para execução ultra-rápida no navegador com TF.js. |
 | **TRELLIS.2** | [microsoft/TRELLIS.2](https://github.com/microsoft/TRELLIS.2) | Modelo de ponta da Microsoft para geração de ativos 3D de alta fidelidade a partir de imagens e texto. |
 | **Unlimited OCR** | [baidu/Unlimited-OCR](https://github.com/baidu/Unlimited-OCR) | Solução avançada de OCR e parsing da Baidu projetada para leitura one-shot de documentos extensos e complexos. |
@@ -269,6 +275,8 @@
 | **ACE-Step 1.5** | [ace-step/ACE-Step-1.5](https://github.com/ace-step/ACE-Step-1.5) | Modelo local de geração musical e composição de áudio de alta fidelidade que supera modelos comerciais. |
 | **AI YouTube Shorts Generator** | [Anil-matcha/AI-Youtube-Shorts-Generator](https://github.com/Anil-matcha/AI-Youtube-Shorts-Generator) | Alternativa open-source ao Opus Clip e Klap para transformar vídeos longos em shorts e cortes verticais automaticamente. |
 | **Auto-Editor** | [WyattBlue/auto-editor](https://github.com/WyattBlue/auto-editor) | Ferramenta de linha de comando para edição automatizada de vídeo e áudio, cortando silêncios e pausas sem intervenção manual. |
+| **autoclip** | [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) | AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。 |
+| **av1-video-encoder-gui** | [Nebula4207/av1-video-encoder-gui](https://github.com/Nebula4207/av1-video-encoder-gui) | Free Windows AV1 video encoder GUI for aomenc, rav1e, SVT-AV1, NVENC, Quick Sync and VP9 with parallel encoding. |
 | **ChatTTS** | [2noise/ChatTTS](https://github.com/2noise/ChatTTS) | Modelo de conversação texto-para-fala de altíssima qualidade com entonações, pausas e risadas naturais. |
 | **Cobalt** | [imputnet/cobalt](https://github.com/imputnet/cobalt) | Ferramenta moderna, limpa e sem anúncios para baixar mídias e vídeos de redes sociais e plataformas de streaming. |
 | **friction** | [friction2d/friction](https://github.com/friction2d/friction) | Ferramenta open-source e leve para motion graphics vetoriais e animação gráfica em tempo real. |
@@ -349,9 +357,11 @@
 | **dex2jar** | [pxb1988/dex2jar](https://github.com/pxb1988/dex2jar) | Ferramentas essenciais para trabalhar com arquivos Android .dex e converter para classes Java (.class / .jar). |
 | **docker-android** | [HQarroum/docker-android](https://github.com/HQarroum/docker-android) | Imagem Docker personalizável que roda emuladores Android completos como um microserviço. |
 | **Expo Skills** | [expo/skills](https://github.com/expo/skills) | Coleção de skills oficiais para coding agents (Claude Code, Cursor) desenvolverem e depurarem projetos Expo e React Native. |
+| **httpsms** | [NdoleStudio/httpsms](https://github.com/NdoleStudio/httpsms) | Send and receive SMS messages using your Android phone programmatically via a simple HTTP API with end to end encryption supported. |
 | **iOS Lead Interview Guide** | [shobhakartiwari/iOS_Lead_Interview](https://github.com/shobhakartiwari/iOS_Lead_Interview) | Guia técnico avançado de arquitetura, concorrência, memória e perguntas para entrevistas de liderança iOS. |
 | **IOSSecuritySuite** | [securing/IOSSecuritySuite](https://github.com/securing/IOSSecuritySuite) | Biblioteca open-source em Swift para segurança mobile: detecção de jailbreak, anti-debug, hooks e integridade. |
 | **LibrePods** | [librepods-org/librepods](https://github.com/librepods-org/librepods) | Liberta os AirPods do ecossistema Apple, trazendo controle de áudio espacial, cancelamento de ruído e status de bateria para Linux e Android. |
+| **nectarlink** | [thtbee/nectarlink](https://github.com/thtbee/nectarlink) | Your Android phone and your PC, working as one. Windows and Linux. Local-first, end-to-end encrypted, no account. |
 | **Objection** | [sensepost/objection](https://github.com/sensepost/objection) | 📱 objection - runtime mobile exploration |
 | **OWASP MSTG** | [OWASP/owasp-mstg](https://github.com/OWASP/owasp-mstg) | Guia oficial da OWASP de testes de segurança, engenharia reversa e pentest em aplicativos móveis. |
 | **phone-harness** | [phone-harness/phone-harness](https://github.com/phone-harness/phone-harness) | let your agent control your phone |
@@ -536,6 +546,7 @@
 |---|---|---|
 | **Activepieces** | [activepieces/activepieces](https://github.com/activepieces/activepieces) | Plataforma open-source de automação de fluxos de IA com suporte nativo a centenas de servidores MCP. |
 | **AIDLC Workflows** | [awslabs/aidlc-workflows](https://github.com/awslabs/aidlc-workflows) | Workflows da AWS Labs para orquestração e padronização do ciclo de vida de desenvolvimento com IA (AI-DLC). |
+| **arcane** | [getarcaneapp/arcane](https://github.com/getarcaneapp/arcane) | Modern Docker Management, Designed for Everyone |
 | **Arr-scripts** | [RandomNinjaAtk/arr-scripts](https://github.com/RandomNinjaAtk/arr-scripts) | Scripts de automação e integração para containers e gerenciadores de mídia da família *arr. |
 | **Awesome Harness Engineering** | [yenanjing/awesome-harness-engineering](https://github.com/yenanjing/awesome-harness-engineering) | Guia com mais de 80 repositórios sobre engenharia de testes, harnesses de avaliação de agentes e frameworks de CI/CD. |
 | **Coolify** | [coollabsio/coolify](https://github.com/coollabsio/coolify) | Plataforma self-hosted tudo-em-um para gerenciar deploys de apps, bancos de dados e serviços (alternativa ao Heroku/Vercel). |
@@ -594,6 +605,7 @@
 | **LibreChat** | [LibreChat-AI/LibreChat](https://github.com/LibreChat-AI/LibreChat) | `ChatGPT Plus, Claude Pro, Poe` | Interface web open-source definitiva para múltiplos modelos de IA com suporte nativo a MCP (Model Context Protocol), Code Interpreter, Artifacts e autenticação multiusuário. |
 | **LibreTranslate** | [LibreTranslate/LibreTranslate](https://github.com/LibreTranslate/LibreTranslate) | `Google Translate API, DeepL` | API e motor de tradução automática 100% open-source, auto-hospedável e offline, sem chaves pagas nem envio de dados para nuvem. |
 | **LocalSend** | [localsend/localsend](https://github.com/localsend/localsend) | `AirDrop, WeTransfer` | Alternativa open-source, segura e multiplataforma ao AirDrop para compartilhamento direto de arquivos via rede local sem nuvem. |
+| **mailflare** | [hieunc229/mailflare](https://github.com/hieunc229/mailflare) | `Google Workspace / Superhuman` | Email for professionals and teams |
 | **Maybe Finance** | [maybe-finance/maybe](https://github.com/maybe-finance/maybe) | `Copilot / Monarch Money` | Aplicativo open-source e auto-hospedado de gestão financeira pessoal e controle de patrimônio. |
 | **Memos** | [usememos/memos](https://github.com/usememos/memos) | `` | Ambiente leve para anotações rápidas e microblogging com total privacidade e auto-hospedagem. |
 | **n8n** | [n8n-io/n8n](https://github.com/n8n-io/n8n) | `Zapier / Make` | Plataforma de automação visual de fluxos de trabalho com centenas de integrações. |
@@ -614,6 +626,7 @@
 | **RustDesk** | [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk) | `TeamViewer, AnyDesk` | Software de acesso remoto e controle desktop auto-hospedado de alto desempenho desenvolvido em Rust, com criptografia ponta a ponta. |
 | **server** | [bitwarden/server](https://github.com/bitwarden/server) | `SaaS Proprietário` | Servidor oficial de backend do Bitwarden para gerenciamento seguro e self-hosted de senhas corporativas. |
 | **Shlink** | [shlinkio/shlink](https://github.com/shlinkio/shlink) | `SaaS Proprietário` | Encurtador de links e URLs definitivo auto-hospedado no seu próprio domínio com estatísticas avançadas (substituto ao Bitly). |
+| **SignuDoc** | [NYLLON-SOFTWARE/SignuDoc](https://github.com/NYLLON-SOFTWARE/SignuDoc) | `DocuSign` | Open-source document signature platform. Not affiliated with DocuSign.  |
 | **Spotube** | [team-spotube/spotube](https://github.com/team-spotube/spotube) | `Spotify Premium` | Cliente open-source de música e podcasts para desktop e mobile alternativo ao Spotify, sem anúncios, sem telemetria e com download direto de playlists para ouvir offline. |
 | **Standard Notes** | [standardnotes/app](https://github.com/standardnotes/app) | `SaaS Proprietário` | Aplicativo de notas e arquivos seguro com criptografia de ponta a ponta (substituto open-source ao Evernote). |
 | **Stirling-PDF** | [Stirling-Tools/Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF) | `Adobe Acrobat / iLovePDF` | Suíte web local completa para juntar, dividir, comprimir, converter e assinar PDFs. |
