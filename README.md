@@ -2,12 +2,12 @@
 
 # ⚡ Awesome AI & Open Source Arsenal
 
-> Uma curadoria definitiva com **511 ferramentas e repositórios open-source de ponta** para IA, desenvolvimento, automação, cibersegurança e self-hosting.
+> Uma curadoria definitiva com **530 ferramentas e repositórios open-source de ponta** para IA, desenvolvimento, automação, cibersegurança e self-hosting.
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![GitHub Stars](https://img.shields.io/github/stars/rogerioc/awesome-ai-arsenal?style=flat&logo=github&color=gold)](https://github.com/rogerioc/awesome-ai-arsenal/stargazers)
 [![Last Commit](https://img.shields.io/github/last-commit/rogerioc/awesome-ai-arsenal?style=flat&logo=git&color=brightgreen)](https://github.com/rogerioc/awesome-ai-arsenal/commits/main)
-[![Arsenal](https://img.shields.io/badge/Arsenal-511%20Projetos-8A2BE2)](#-categorias)
+[![Arsenal](https://img.shields.io/badge/Arsenal-530%20Projetos-8A2BE2)](#-categorias)
 [![Status](https://img.shields.io/badge/Curadoria-100%25%20Auditada-blue?logo=checkmarx)](#-guia-rápido-por-tarefa-quick-lookup-for-agents--devs)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
@@ -185,6 +185,7 @@
 | **Open-Notebook** | [lfnovo/open-notebook](https://github.com/lfnovo/open-notebook) | Caderno de estudos inteligente com RAG multi-documento para síntese e perguntas sobre PDFs (alternativa ao NotebookLM). |
 | **OpenViking** | [volcengine/OpenViking](https://github.com/volcengine/OpenViking) | Engine de alta performance da ByteDance para inferência, decodificação e paralelismo de modelos de IA. |
 | **Overmind** | [overmind-core/overmind](https://github.com/overmind-core/overmind) | Stack que transforma dados de agentes em modelos especializados para tarefas específicas via fine-tuning. |
+| **R2R** | [SciPhi-AI/R2R](https://github.com/SciPhi-AI/R2R) | Sistema Agentic RAG pronto para produção para ingestão multimodal, indexação e busca em bases de documentos. |
 | **RAGFlow** | [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | Motor de RAG open-source de nível corporativo com compreensão profunda de documentos complexos e interface de chat. |
 | **TensorZero** | [tensorzero/tensorzero](https://github.com/tensorzero/tensorzero) | Gateway e infraestrutura open-source para otimização, feedback e orquestração de LLMs em produção. |
 | **trnrt** | [RunanywhereAI/trnrt](https://github.com/RunanywhereAI/trnrt) | The open LLM inference engine for AWS Trainium: NKI megakernels, 1M-token context, OpenAI-compatible API. By RunAnywhere. |
@@ -205,6 +206,7 @@
 |---|---|---|
 | **4D-Humans** | [shubham-goel/4D-Humans](https://github.com/shubham-goel/4D-Humans) | Reconstrução de poses e silhuetas humanas 3D no tempo a partir de vídeos comuns. |
 | **blender** | [blender/blender](https://github.com/blender/blender) | A mais consagrada suíte open-source para modelagem 3D, animação, simulação e renderização. |
+| **BlendRelay MCP** | [shefq/blendrelay-mcp](https://github.com/shefq/blendrelay-mcp) | Add-on e servidor MCP para Blender que permite rabiscar ideias na viewport e guiar edições 3D com prompts e referências. |
 | **ClearCam** | [roryclear/clearcam](https://github.com/roryclear/clearcam) | Adiciona detecção de objetos, rastreamento, notificações mobile e busca com IA a qualquer câmera de segurança. |
 | **Detectron2** | [facebookresearch/detectron2](https://github.com/facebookresearch/detectron2) | Plataforma de visão computacional da Meta para detecção de objetos de ponta, segmentação de instâncias e segmentação panóptica. |
 | **Diffusers** | [huggingface/diffusers](https://github.com/huggingface/diffusers) | A biblioteca padrão da indústria para modelos de difusão de imagem, áudio e vídeo da Hugging Face. |
@@ -215,22 +217,28 @@
 | **Fooocus** | [lllyasviel/Fooocus](https://github.com/lllyasviel/Fooocus) | Interface simplificada e otimizada para geração de imagens de alta qualidade com SDXL (alternativa local ao Midjourney). |
 | **freemocap** | [freemocap/freemocap](https://github.com/freemocap/freemocap) | Sistema open-source de captura de movimento (MoCap) 3D corporal sem marcadores usando câmeras comuns. |
 | **gods-eye-view** | [bilawalsidhu/gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view) | Simulador de satélite espião em 3D no navegador com visualização e tracking de dados geoespaciais em tempo real. |
+| **Hunyuan3D-2** | [Tencent-Hunyuan/Hunyuan3D-2](https://github.com/Tencent-Hunyuan/Hunyuan3D-2) | Modelos de difusão 3D em larga escala da Tencent para gerar ativos 3D com geometria e texturas de alta resolução a partir de imagens. |
 | **idol-sdk** | [speridlabs/idol-sdk](https://github.com/speridlabs/idol-sdk) | Idol: a single image to 3D Gaussians. Inference SDK and demo. |
 | **img2threejs** | [img2threejs/img2threejs](https://github.com/img2threejs/img2threejs) | Rebuild the object in a reference image as a code-only, procedural Three.js model. |
 | **JoltPhysics** | [jrouwe/JoltPhysics](https://github.com/jrouwe/JoltPhysics) | A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West and Death Stranding 2. |
 | **LivePortrait** | [KwaiVGI/LivePortrait](https://github.com/KwaiVGI/LivePortrait) | Anima retratos e fotos estáticas reproduzindo expressões faciais e movimentos de vídeo de referência. |
+| **MCP for Blender** | [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) | Plugin e servidor MCP para controlar o Blender 3D diretamente via LLMs (criação de cenas, materiais e renderização por prompt). |
 | **mediapipe** | [google-ai-edge/mediapipe](https://github.com/google-ai-edge/mediapipe) | Soluções de ML da Google para visão computacional em tempo real: pose, rastreamento facial e mãos. |
 | **meshoptimizer** | [zeux/meshoptimizer](https://github.com/zeux/meshoptimizer) | Mesh optimization library that makes meshes smaller and faster to render |
 | **mmpose** | [open-mmlab/mmpose](https://github.com/open-mmlab/mmpose) | Toolbox avançada da OpenMMLab para estimativa de pose 2D e 3D humana e de objetos. |
+| **Nerfstudio** | [nerfstudio-project/nerfstudio](https://github.com/nerfstudio-project/nerfstudio) | Estúdio modular e colaborativo para criar, treinar e explorar cenas 3D a partir de fotos e vídeos usando NeRFs. |
 | **openvdb** | [AcademySoftwareFoundation/openvdb](https://github.com/AcademySoftwareFoundation/openvdb) | Padrão da indústria cinematográfica da Academy para armazenamento e manipulação eficiente de dados volumétricos e simulações 3D. |
 | **Pixel-art Gaussian Splat** | [cobanov/pixelart-gaussiansplat](https://github.com/cobanov/pixelart-gaussiansplat) | Visualizador e conversor de modelos 3D para Gaussian Splatting em estética pixel-art diretamente no navegador com Three.js. |
 | **recastnavigation** | [recastnavigation/recastnavigation](https://github.com/recastnavigation/recastnavigation) | Industry-standard navigation-mesh toolset for games |
 | **RuView** | [ruvnet/RuView](https://github.com/ruvnet/RuView) | Transforma sinais Wi-Fi em inteligência espacial em tempo real, presença e monitoramento sem câmeras. |
 | **SadTalker** | [OpenTalker/SadTalker](https://github.com/OpenTalker/SadTalker) | Produz vídeos de cabeças falantes (Talking Heads) a partir de uma foto e um áudio de voz. |
+| **Sculta (ex-Forma)** | [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | Engine de modelagem 3D B-rep headless em Rust (~1.2 MB) com CLI e servidor MCP para agentes de IA gerarem peças 3D. |
+| **ShaderAgent** | [VAST-AI-Research/ShaderAgent](https://github.com/VAST-AI-Research/ShaderAgent) | Agente autônomo para geração e edição procedural de materiais e shaders no Blender. |
 | **spritefusion-sprite-normals** | [Hugo-Dz/spritefusion-sprite-normals](https://github.com/Hugo-Dz/spritefusion-sprite-normals) | Ferramenta em Rust para geração automática de normal maps com iluminação dinâmica para sprites 2D e spritesheets de jogos. |
 | **Terrain3D** | [TokisanGames/Terrain3D](https://github.com/TokisanGames/Terrain3D) | A high performance, editable terrain system for Godot 4. |
 | **tfjs-models** | [tensorflow/tfjs-models](https://github.com/tensorflow/tfjs-models) | Modelos pré-treinados de visão computacional e pose para execução ultra-rápida no navegador com TF.js. |
 | **TRELLIS.2** | [microsoft/TRELLIS.2](https://github.com/microsoft/TRELLIS.2) | Modelo de ponta da Microsoft para geração de ativos 3D de alta fidelidade a partir de imagens e texto. |
+| **TripoSR** | [VAST-AI-Research/TripoSR](https://github.com/VAST-AI-Research/TripoSR) | Modelo rápido de reconstrução 3D capaz de gerar uma malha 3D completa a partir de uma única foto. |
 | **Unlimited OCR** | [baidu/Unlimited-OCR](https://github.com/baidu/Unlimited-OCR) | Solução avançada de OCR e parsing da Baidu projetada para leitura one-shot de documentos extensos e complexos. |
 | **Upscayl** | [upscayl/upscayl](https://github.com/upscayl/upscayl) | Upscaler de imagens e fotos via inteligência artificial gratuito e de código aberto para desktop (macOS, Linux e Windows), com múltiplos modelos de super-resolução. |
 | **WiFi DensePose** | [superstar1225/DensePose_from_WiFi](https://github.com/superstar1225/DensePose_from_WiFi) | Rastreia a posição e postura corporal de pessoas através de paredes utilizando interferência de sinal Wi-Fi. |
@@ -516,6 +524,7 @@
 | **Nhost** | [nhost/nhost](https://github.com/nhost/nhost) | Plataforma backend open-source com PostgreSQL, GraphQL, Autenticação e Storage (alternativa ao Firebase e Supabase). |
 | **No AI Slop** | [petergyang/no-ai-slop](https://github.com/petergyang/no-ai-slop) | Remove mais de 20 padrões de escrita robótica de IA, deixando o texto natural e humano. |
 | **Open Code Review** | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | CLI de code review inteligente da Alibaba que combina regras determinísticas rápidas com LLMs. |
+| **OpenIDEA** | [l0ng-ai/openidea](https://github.com/l0ng-ai/openidea) | IDE desktop nativa em Rust inspirada no IntelliJ IDEA com debugger, Git, cliente HTTP/DB e baixo consumo de memória. |
 | **Pake** | [tw93/Pake](https://github.com/tw93/Pake) | Utilitário em Rust/Tauri que transforma qualquer página web ou ferramenta em um aplicativo desktop nativo e ultraleve (<10 MB), substituindo wrappers Electron pesados. |
 | **PDF Craft** | [oomol-lab/pdf-craft](https://github.com/oomol-lab/pdf-craft) | Utilitário de alta performance para converter e manipular PDFs para múltiplos formatos estruturados. |
 | **pdfme** | [pdfme/pdfme](https://github.com/pdfme/pdfme) | Gerador de PDFs e editor visual em TypeScript, leve e personalizável para web e Node. |
@@ -553,6 +562,7 @@
 | **core** | [openremote/core](https://github.com/openremote/core) | Plataforma 100% open-source de IoT com gestão de dispositivos, automação por regras e dashboards. |
 | **Dagu** | [dagu-org/dagu](https://github.com/dagu-org/dagu) | Orquestrador leve e database-free para rodar DAGs declarativas em YAML; alternativa direta ao Airflow e Cron. |
 | **docetl** | [ucbepic/docetl](https://github.com/ucbepic/docetl) | Sistema da UC Berkeley para reescrita agêntica e execução otimizada de queries sobre documentos complexos. |
+| **Evolution API** | [evolution-foundation/evolution-api](https://github.com/evolution-foundation/evolution-api) | API open-source para integração com WhatsApp com conectores nativos para Typebot, Chatwoot, Dify, n8n e OpenAI. |
 | **Filee** | [KnifeLemon/Filee](https://github.com/KnifeLemon/Filee) | Free, open-source file converter. Convert 263 formats offline in your browser. |
 | **Fleetbase** | [fleetbase/fleetbase](https://github.com/fleetbase/fleetbase) | Sistema operacional modular open-source para gestão de frotas, entregas e supply chain. |
 | **Floci** | [floci-io/floci](https://github.com/floci-io/floci) | Emulador local de serviços AWS leve, rápido e gratuito, servindo como alternativa open-source ao LocalStack. |
@@ -566,6 +576,7 @@
 | **ppt-master** | [hugohe3/ppt-master](https://github.com/hugohe3/ppt-master) | AI turns documents or topics into real, native PowerPoint decks. |
 | **Uniterm** | [uniterm-app/uniterm](https://github.com/uniterm-app/uniterm) | Aplicativo que suporta mais de 30 protocolos de conexão e permite que agentes de IA rodem comandos shell. |
 | **unstract** | [Zipstack/unstract](https://github.com/Zipstack/unstract) | Plataforma no-code com LLMs para estruturar documentos complexos e criar pipelines de ETL sem código. |
+| **WAHA** | [devlikeapro/waha](https://github.com/devlikeapro/waha) | WhatsApp HTTP API em Docker pronta para automação de mensagens e integração direta com n8n. |
 
 ---
 
@@ -588,9 +599,11 @@
 | **ChangeDetection.io** | [dgtlmoon/changedetection.io](https://github.com/dgtlmoon/changedetection.io) | `Visualping, Distill.io` | Ferramenta self-hosted para monitoramento contínuo de alterações em páginas web, quedas de preço e alertas de estoque em tempo real. |
 | **chatwoot** | [chatwoot/chatwoot](https://github.com/chatwoot/chatwoot) | `SaaS Proprietário` | Plataforma open-source de atendimento ao cliente e live-chat omnicanal, alternativa ao Intercom e Zendesk. |
 | **corteza** | [cortezaproject/corteza](https://github.com/cortezaproject/corteza) | `SaaS Proprietário` | Plataforma low-code completa para gestão empresarial e CRM, alternativa 100% open-source e privada ao Salesforce. |
+| **Counterscale** | [benvinegar/counterscale](https://github.com/benvinegar/counterscale) | `Google Analytics / Plausible` | Web analytics escalável, leve e self-hosted projetado para rodar em Cloudflare Workers. |
 | **Docmost** | [docmost/docmost](https://github.com/docmost/docmost) | `Notion e confluence` | Wiki e plataforma de documentação colaborativa em tempo real para times (alternativa ao Notion e Confluence). |
 | **EdgeEver** | [edgeever/edgeever](https://github.com/edgeever/edgeever) | `Evernote` | Aplicativo de anotações em três colunas que roda na infraestrutura gratuita da Cloudflare. |
 | **FileCodeBox** | [vastsa/FileCodeBox](https://github.com/vastsa/FileCodeBox) | `SaaS Proprietário` | Compartilhamento anônimo e temporário de arquivos e textos via código ou QR code estilo locker. |
+| **Frappe CRM** | [frappe/crm](https://github.com/frappe/crm) | `HubSpot / Pipedrive` | CRM open-source moderno, completo e self-hosted para gestão de leads, funil de vendas e atendimento. |
 | **Ghost** | [TryGhost/Ghost](https://github.com/TryGhost/Ghost) | `SaaS Proprietário` | Plataforma open-source profissional de publicação independente, newsletters e blogs, alternativa ao Substack e Medium. |
 | **graphic-walker** | [Kanaries/graphic-walker](https://github.com/Kanaries/graphic-walker) | `Tableau` | An open source alternative to Tableau. Embeddable visual analytic |
 | **Haven** | [ancsemi/Haven](https://github.com/ancsemi/Haven) | `SaaS Proprietário` | Chat privado e auto-hospedado sem nuvem, sem telemetria e sem Big Tech (alternativa ao Discord). |
@@ -614,9 +627,11 @@
 | **Oomwoo** | [makerspet/oomwoo](https://github.com/makerspet/oomwoo) | `iRobot Roomba, Roborock` | Aspirador robô totalmente open-source com navegação LiDAR SLAM, ROS2, ESP32, Raspberry Pi e integração nativa com o Home Assistant para automação residencial livre de nuvem proprietária. |
 | **Open SaaS** | [wasp-lang/open-saas](https://github.com/wasp-lang/open-saas) | `SaaS Boilerplates pagos ($200+)` | Boilerplate full-stack 100% gratuito (React, NodeJS, Prisma, Stripe) com autenticação, pagamentos, tarefas em background e suporte nativo a agentes de IA. |
 | **OpenPanel** | [openpanel-dev/openpanel](https://github.com/openpanel-dev/openpanel) | `Mixpanel, Amplitude` | Plataforma self-hosted de analytics de produto e tráfego web moderna e focada em privacidade, alternativa direta ao Mixpanel e Amplitude. |
+| **OpenUU** | [onekb/OpenUU](https://github.com/onekb/OpenUU) | `AnyDesk / Parsec` | App de acesso remoto que faz streaming de janelas individuais de aplicativos a até 60 FPS com áudio, clipboard e transferência de arquivos. |
 | **OpenWA** | [rmyndharis/OpenWA](https://github.com/rmyndharis/OpenWA) | `Twilio / Z-API` | Gateway de API do WhatsApp gratuito, auto-hospedado e de código aberto para envio e recebimento de mensagens. |
 | **OpnForm** | [OpnForm/OpnForm](https://github.com/OpnForm/OpnForm) | `Typeform` | Beautiful Open-Source Form Builder |
 | **Paperless-ngx** | [paperless-ngx/paperless-ngx](https://github.com/paperless-ngx/paperless-ngx) | `` | Indexador e gerenciador de documentos físicos digitalizados com OCR automático e busca instantânea. |
+| **Papermark** | [papermark/papermark](https://github.com/papermark/papermark) | `DocSend` | Alternativa open-source ao DocSend para compartilhamento seguro de documentos, data rooms e analytics de leitura. |
 | **Pear Desktop** | [pear-devs/pear-desktop](https://github.com/pear-devs/pear-desktop) | `YouTube Music Desktop, Spotify` | Player desktop moderno para YouTube Music com bloqueador nativo de anúncios, suporte a temas, letras sincronizadas e plugins. |
 | **Pi.Alert** | [leiweibau/Pi.Alert](https://github.com/leiweibau/Pi.Alert) | `SaaS Proprietário` | Monitor de rede LAN/WiFi que alerta em tempo real sobre a conexão de dispositivos não autorizados. |
 | **plane** | [makeplane/plane](https://github.com/makeplane/plane) | `SaaS Proprietário` | Alternativa open-source e self-hosted ao Jira, Linear e Asana para gestão de projetos e sprints. |
@@ -624,6 +639,7 @@
 | **Rallly** | [lukevella/rallly](https://github.com/lukevella/rallly) | `SaaS Proprietário` | Ferramenta open-source para agendamento de reuniões e votação de horários em grupo (substituto ao Doodle). |
 | **Reactive Resume** | [reactive-resume/reactive-resume](https://github.com/reactive-resume/reactive-resume) | `Novoresume, Canva Resumes` | Construtor completo de currículos profissionais, gratuito, focado em privacidade, altamente customizável e exportável em PDF. |
 | **RustDesk** | [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk) | `TeamViewer, AnyDesk` | Software de acesso remoto e controle desktop auto-hospedado de alto desempenho desenvolvido em Rust, com criptografia ponta a ponta. |
+| **Scira** | [zaidmukaddam/scira](https://github.com/zaidmukaddam/scira) | `Perplexity Pro` | Motor de busca open-source alimentado por IA com respostas fundamentadas e citações (antigo MiniPerplx). |
 | **server** | [bitwarden/server](https://github.com/bitwarden/server) | `SaaS Proprietário` | Servidor oficial de backend do Bitwarden para gerenciamento seguro e self-hosted de senhas corporativas. |
 | **Shlink** | [shlinkio/shlink](https://github.com/shlinkio/shlink) | `SaaS Proprietário` | Encurtador de links e URLs definitivo auto-hospedado no seu próprio domínio com estatísticas avançadas (substituto ao Bitly). |
 | **SignuDoc** | [NYLLON-SOFTWARE/SignuDoc](https://github.com/NYLLON-SOFTWARE/SignuDoc) | `DocuSign` | Open-source document signature platform. Not affiliated with DocuSign.  |
@@ -636,6 +652,7 @@
 | **Suwayomi-Server** | [Suwayomi/Suwayomi-Server](https://github.com/Suwayomi/Suwayomi-Server) | `Apps pagos de leitura` | Servidor e cliente desktop multiplataforma para leitura de mangás e quadrinhos baseado na arquitetura Tachiyomi. |
 | **TREK** | [liketrek/TREK](https://github.com/liketrek/TREK) | `TripIt / Notion` | Planejador de viagens e roteiros auto-hospedado com mapas interativos, colaboração em tempo real e orçamentos. |
 | **Twenty** | [twentyhq/twenty](https://github.com/twentyhq/twenty) | `Salesforce / HubSpot` | CRM moderno de código aberto projetado para a era da IA, altamente customizável e auto-hospedado. |
+| **Typebot** | [baptisteArno/typebot.io](https://github.com/baptisteArno/typebot.io) | `Typeform / Manychat` | Construtor visual open-source e self-hosted de chatbots conversacionais com integração a WhatsApp, webhooks e OpenAI. |
 | **Umami** | [umami-software/umami](https://github.com/umami-software/umami) | `Google Analytics` | Analytics de sites simples, rápido, em conformidade com a LGPD e sem coletar dados invasivos. |
 | **univer** | [dream-num/univer](https://github.com/dream-num/univer) | `Google Sheets / Microsoft Excel SDK` | Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core. |
 | **Vaultwarden** | [dani-garcia/vaultwarden](https://github.com/dani-garcia/vaultwarden) | `1Password / LastPass` | Servidor alternativo em Rust compatível com todos os clientes oficiais do Bitwarden. |
@@ -663,12 +680,14 @@
 | **check-if-email-exists** | [reacherhq/check-if-email-exists](https://github.com/reacherhq/check-if-email-exists) | Validador e verificador de existência de e-mails em Rust com backend HTTP, testando MX, SMTP e sintaxe sem enviar mensagens reais. |
 | **Claude Ads** | [AgriciDaniel/claude-ads](https://github.com/AgriciDaniel/claude-ads) | Skill para o Claude auditar contas de anúncios (Google, Meta, etc.), detectar desperdícios e sugerir melhorias. |
 | **claude-trading-skills** | [tradermonty/claude-trading-skills](https://github.com/tradermonty/claude-trading-skills) | Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development. |
+| **Dittofeed** | [dittofeed/dittofeed](https://github.com/dittofeed/dittofeed) | Plataforma open-source de automação de marketing, jornadas de engajamento e mensageria transacional. |
 | **Fincept Terminal** | [Fincept-Corporation/FinceptTerminal](https://github.com/Fincept-Corporation/FinceptTerminal) | Terminal financeiro desktop com dados de mercado, relatórios de pesquisa e alternativas ao Bloomberg. |
 | **FinRL** | [AI4Finance-Foundation/FinRL](https://github.com/AI4Finance-Foundation/FinRL) | Framework para treinamento de agentes de trading algorítmico usando aprendizado por reforço. |
 | **Founder Skill** | [Jakeschincariol/founder-skill](https://github.com/Jakeschincariol/founder-skill) | 11 skills para Claude testarem modelos de negócio antes do lançamento. |
 | **GeoLibre** | [opengeos/GeoLibre](https://github.com/opengeos/GeoLibre) | Plataforma GIS cloud-native leve para visualização, exploração e análise de dados geoespaciais. |
 | **Google Timeline Visualizer** | [manolotis/google-timeline-visualizer](https://github.com/manolotis/google-timeline-visualizer) | Dashboard interativo para mapear viagens e trajetos exportados do histórico do Google Maps. |
 | **Lago** | [getlago/lago](https://github.com/getlago/lago) | API e plataforma open-source de billing, medição de uso e faturamento baseado em consumo (alternativa ao Stripe Billing). |
+| **Marketing Skills** | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | Coleção de skills de marketing (CRO, copywriting, SEO e growth) para Claude Code e agentes de IA. |
 | **Open-SEO** | [every-app/open-seo](https://github.com/every-app/open-seo) | Suíte open-source para auditoria técnica de SEO, análise de palavras-chave e ranqueamento (alternativa ao Semrush). |
 | **OpenTerminal** | [ErTasselli/OpenTerminal](https://github.com/ErTasselli/OpenTerminal) | Dashboard interativo de inteligência e trading financeiro no estilo terminal clássico, operando integralmente com dados públicos de mercado sem chaves pagas ou assinaturas. |
 | **Social Media Agent** | [langchain-ai/social-media-agent](https://github.com/langchain-ai/social-media-agent) | Agente autônomo com LangGraph para curadoria, criação e agendamento de publicações em múltiplas redes sociais. |
