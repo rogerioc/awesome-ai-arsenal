@@ -2,12 +2,12 @@
 
 # ⚡ Awesome AI & Open Source Arsenal
 
-> Uma curadoria definitiva com **530 ferramentas e repositórios open-source de ponta** para IA, desenvolvimento, automação, cibersegurança e self-hosting.
+> Uma curadoria definitiva com **574 ferramentas e repositórios open-source de ponta** para IA, desenvolvimento, automação, cibersegurança e self-hosting.
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![GitHub Stars](https://img.shields.io/github/stars/rogerioc/awesome-ai-arsenal?style=flat&logo=github&color=gold)](https://github.com/rogerioc/awesome-ai-arsenal/stargazers)
 [![Last Commit](https://img.shields.io/github/last-commit/rogerioc/awesome-ai-arsenal?style=flat&logo=git&color=brightgreen)](https://github.com/rogerioc/awesome-ai-arsenal/commits/main)
-[![Arsenal](https://img.shields.io/badge/Arsenal-530%20Projetos-8A2BE2)](#-categorias)
+[![Arsenal](https://img.shields.io/badge/Arsenal-574%20Projetos-8A2BE2)](#-categorias)
 [![Status](https://img.shields.io/badge/Curadoria-100%25%20Auditada-blue?logo=checkmarx)](#-guia-rápido-por-tarefa-quick-lookup-for-agents--devs)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
@@ -35,10 +35,13 @@
 | **Design de interfaces, diagramação visual, DER e CAD** | [`Impeccable`](https://github.com/pbakaus/impeccable), [`Penpot`](https://github.com/penpot/penpot), [`Excalidraw`](https://github.com/excalidraw/excalidraw), [`Puck`](https://github.com/puckeditor/puck), [`DrawDB`](https://github.com/drawdb-io/drawdb), [`SVG.js`](https://github.com/svgdotjs/svg.js) | [6. 🎨 Design & Prototipagem](#categoria-6) |
 | **Substitutos self-hosted para economizar em SaaS pagos** | [`Ghost`](https://github.com/TryGhost/Ghost) *(Substack)*, [`Strapi`](https://github.com/strapi/strapi) *(Contentful)*, [`Plane`](https://github.com/makeplane/plane) *(Jira)*, [`Bitwarden Server`](https://github.com/bitwarden/server) *(1Password)*, [`Chatwoot`](https://github.com/chatwoot/chatwoot) *(Intercom)*, [`Invoice Ninja`](https://github.com/invoiceninja/invoiceninja) *(FreshBooks)*, [`Wiki.js`](https://github.com/requarks/wiki) *(Confluence)*, [`RustDesk`](https://github.com/rustdesk/rustdesk) *(TeamViewer)*, [`Jellyfin`](https://github.com/jellyfin/jellyfin) *(Plex)*, [`9Drive`](https://github.com/zenhosta/9drive) *(Google Drive)*, [`LocalSend`](https://github.com/localsend/localsend) *(AirDrop)*, [`Supabase`](https://github.com/supabase/supabase) *(Firebase)* | [11. 🏠 Substitutos Open-Source](#categoria-11) |
 | **Edição, animação 2D/VFX, áudio e download de mídias** | [`OpenCut`](https://github.com/OpenCut-app/OpenCut) *(CapCut)*, [`OpenToonz`](https://github.com/opentoonz/opentoonz) *(Studio Ghibli)*, [`Natron`](https://github.com/NatronGitHub/Natron) *(After Effects)*, [`OpenMontage`](https://github.com/calesthio/OpenMontage), [`Remotion`](https://github.com/remotion-dev/remotion), [`yt-dlp`](https://github.com/yt-dlp/yt-dlp), [`Cobalt`](https://github.com/imputnet/cobalt), [`Whisper`](https://github.com/openai/whisper), [`Moonshine`](https://github.com/moonshine-ai/moonshine) | [5. 🎬 Áudio & Vídeo](#categoria-5) |
-| **Dashboards, Business Intelligence & Ciência de Dados** | [`Apache Superset`](https://github.com/apache/superset), [`Metabase`](https://github.com/metabase/metabase), [`Surprise`](https://github.com/NicolasHug/Surprise) *(Recomendações)* | [12. 📊 Ciência de Dados & BI](#categoria-12) |
+| **Dashboards, Business Intelligence & Ciência de Dados** | [`Apache Superset`](https://github.com/apache/superset), [`Metabase`](https://github.com/metabase/metabase), [`Surprise`](https://github.com/NicolasHug/Surprise) *(Recomendações)* | [11. 🏠 Substitutos Open-Source](#categoria-11) / [12. 📈 Negócios & Dados](#categoria-12) |
 | **Trading quantitativo & inteligência financeira** | [`Vibe-Trading`](https://github.com/HKUDS/Vibe-Trading), [`Superior Trade`](https://github.com/Superior-Trade/trading-terminal), [`TradingAgents`](https://github.com/TauricResearch/TradingAgents), [`Fincept Terminal`](https://github.com/Fincept-Corporation/FinceptTerminal), [`FinRL`](https://github.com/AI4Finance-Foundation/FinRL) | [12. 📈 Negócios & Finanças](#categoria-12) |
 | **Cibersegurança, pentest, scanning de rede & OSINT** | [`Masscan`](https://github.com/robertdavidgraham/masscan), [`Mimikatz`](https://github.com/gentilkiwi/mimikatz), [`BloodHound`](https://github.com/SpecterOps/BloodHound), [`Evil-WinRM`](https://github.com/Hackplayers/evil-winrm), [`Wazuh`](https://github.com/wazuh/wazuh), [`Caldera`](https://github.com/apache/caldera), [`Infection Monkey`](https://github.com/guardicore/monkey), [`CyberChef`](https://github.com/gchq/CyberChef) | [8. 🛡️ Cibersegurança](#categoria-8) |
 | **Proteger privacidade, bloquear anúncios e telemetria** | [`SearXNG`](https://github.com/searxng/searxng), [`Free-My-TV`](https://github.com/simbasjungles/free-my-tv), [`AdGuard Home`](https://github.com/AdguardTeam/AdGuardHome), [`Brave Browser`](https://github.com/brave/brave-browser), [`ExifCleaner`](https://github.com/szTheory/exifcleaner), [`uBlock Origin`](https://github.com/gorhill/uBlock) | [13. 🔒 Privacidade](#categoria-13) |
+| **Robótica, simulação física, hardware & smart home** | [`LeRobot`](https://github.com/huggingface/lerobot), [`MuJoCo`](https://github.com/google-deepmind/mujoco), [`ROS 2`](https://github.com/ros2/ros2), [`Home Assistant`](https://github.com/home-assistant/core), [`Scrypted`](https://github.com/koush/scrypted), [`MicroPython`](https://github.com/micropython/micropython) | [14. 🦾 Robótica & IoT](#categoria-14) |
+| **Desenvolvimento de jogos, engines, física & VFX 3D** | [`JoltPhysics`](https://github.com/jrouwe/JoltPhysics), [`Terrain3D`](https://github.com/TokisanGames/Terrain3D), [`RecastNavigation`](https://github.com/recastnavigation/recastnavigation), [`meshoptimizer`](https://github.com/zeux/meshoptimizer), [`Effekseer`](https://github.com/effekseer/Effekseer) | [15. 🎮 Game Dev](#categoria-15) |
+| **Skills, plugins & servidores MCP para coding agents** | [`UI/UX Pro Max`](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill), [`Caveman`](https://github.com/JuliusBrussee/caveman), [`Humanizer`](https://github.com/blader/humanizer), [`Claude-BugHunter`](https://github.com/elementalsouls/Claude-BugHunter), [`MCP for Blender`](https://github.com/ahujasid/mcp-for-blender) | [16. 🧩 Skills & MCPs](#categoria-16) |
 
 ---
 
@@ -57,6 +60,9 @@
 - [11. 🏠 Substitutos Open-Source de Apps Pagos (Self-Hosted)](#categoria-11)
 - [12. 📈 IA para Negócios, Marketing & Finanças](#categoria-12)
 - [13. 🔒 Privacidade Digital & Anti-Rastreamento](#categoria-13)
+- [14. 🦾 Robótica, Hardware, IoT & Automação Residencial](#categoria-14)
+- [15. 🎮 Game Dev, Engines & Física 3D](#categoria-15)
+- [16. 🧩 Skills, Plugins & Servidores MCP](#categoria-16)
 
 ---
 
@@ -70,36 +76,28 @@
 | **500 AI Agents Projects** | [ashishpatel26/500-AI-Agents-Projects](https://github.com/ashishpatel26/500-AI-Agents-Projects) | Coleção com mais de 500 tutoriais e projetos práticos de agentes autônomos de IA. |
 | **Agent Desktop** | [vercel-labs/agent-desktop](https://github.com/vercel-labs/agent-desktop) | CLI de Computer Use da Vercel para agentes de IA operarem a área de trabalho e aplicações de forma autônoma. |
 | **Agent-S** | [simular-ai/Agent-S](https://github.com/simular-ai/Agent-S) | Framework de agentes autônomos GUI que interagem com o sistema operacional e computadores exatamente como um ser humano. |
-| **Agent-Skills** | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | Biblioteca padronizada de habilidades de engenharia prontas para produção para agentes de código (Claude Code, Cursor, Antigravity). |
 | **Agentic Inbox** | [cloudflare/agentic-inbox](https://github.com/cloudflare/agentic-inbox) | Cliente de email inteligente e auto-hospedado rodando 100% em Cloudflare Workers com agente de IA integrado para triagem. |
 | **AgentTrace** | [luoyuctl/agenttrace](https://github.com/luoyuctl/agenttrace) | TUI/CLI local-first em Rust para auditoria e observabilidade de sessões de agentes de código (análise de custo, tokens, latência e taxas de falha). |
 | **AI Agents for Beginners** | [microsoft/ai-agents-for-beginners](https://github.com/microsoft/ai-agents-for-beginners) | Curso e guia oficial da Microsoft para criação e arquitetura de sistemas com agentes de IA. |
 | **AI Memory Architecture** | [akitaonrails/ai-memory](https://github.com/akitaonrails/ai-memory) | Estudos práticos e implementações de arquiteturas de memória persistente para agentes de IA. |
 | **Aider** | [paul-gauthier/aider](https://github.com/paul-gauthier/aider) | Ferramenta de pair-programming de IA no terminal com suporte a git e múltiplos modelos. |
-| **Anatomy** | [wheresryan22/anatomy](https://github.com/wheresryan22/anatomy) | Agent Skill especializada em gerar ilustrações isométricas interativas e detalhadas de arquiteturas complexas, diagramas de sistemas e máquinas em SVG e WebGL. |
 | **AnyModelBot** | [modelflare-ai/AnyModelBot](https://github.com/modelflare-ai/AnyModelBot) | Assistente agêntico local-first para desktop com perfis personalizados, execução de comandos e automação. |
 | **assistant-ui** | [assistant-ui/assistant-ui](https://github.com/assistant-ui/assistant-ui) | Biblioteca completa em React / TypeScript para interfaces de chat, agentes e assistentes de IA. |
 | **autogen** | [microsoft/autogen](https://github.com/microsoft/autogen) | Framework avançado da Microsoft para orquestração e conversação multi-agente autônoma. |
 | **Awesome Foundation Agents** | [FoundationAgents/awesome-foundation-agents](https://github.com/FoundationAgents/awesome-foundation-agents) | Curadoria consolidada de pesquisas, papers, benchmarks e repositórios sobre agentes fundamentais de IA. |
-| **Billion Context** | [ranxianglei/billion-context](https://github.com/ranxianglei/billion-context) | Plugin de compressão extrema de contexto para sessões de meses com bilhões de tokens em coding assistants. |
-| **Book-to-Skill** | [virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill) | Converte livros e manuais extensos em skills estruturadas e acionáveis para agentes de IA. |
 | **botpress** | [botpress/botpress](https://github.com/botpress/botpress) | Plataforma open-source para construção e orquestração de chatbots inteligentes e agentes conversacionais autônomos. |
 | **burn-baby-burn** | [dtnewman/burn-baby-burn](https://github.com/dtnewman/burn-baby-burn) | A bash one-liner that burns Claude Code or Codex tokens on purpose. |
 | **cache-maxxing** | [5m0k3/cache-maxxing](https://github.com/5m0k3/cache-maxxing) | A bar above your chat to see when Claude's prompt cache expires, and what your next message will cost, before you send it. |
-| **Caveman** | [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) | Compressão e redução viral de tokens de contexto para coding agents (why use many token when few token do trick). |
 | **Cindy** | [makecindy/cindy](https://github.com/makecindy/cindy) | Agente autônomo open-source pronto para uso que unifica múltiplos harnesses (Claude Code, Codex) e modelos para operar seu computador e apps locais. |
-| **Claude Code Game Studios** | [Donchitos/Claude-Code-Game-Studios](https://github.com/Donchitos/Claude-Code-Game-Studios) | Transforma o Claude Code em um estúdio completo de desenvolvimento de jogos com 49 agentes de IA e 72 workflow skills. |
 | **Claude Code Router** | [musistudio/claude-code-router](https://github.com/musistudio/claude-code-router) | Painel de controle local para agentes de IA: roteamento inteligente entre modelos, fusão de capacidades e orquestração de ferramentas. |
 | **CLI-Anything** | [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) | Transforma qualquer software em CLI agent-native para permitir que agentes de IA controlem aplicações legadas e ferramentas complexas. |
 | **CodeGraph** | [colbymchenry/codegraph](https://github.com/colbymchenry/codegraph) | Knowledge graph pré-indexado de código com sincronização automática em mudanças de arquivo para Claude Code, Codex e Cursor. |
-| **Context Mode** | [mksglu/context-mode](https://github.com/mksglu/context-mode) | Otimizador de janela de contexto para agentes via MCP e hooks, reduzindo drasticamente o consumo de tokens de ferramentas. |
 | **CopperPilot CLI** | [CopperPilot/copper-pilot-cli](https://github.com/CopperPilot/copper-pilot-cli) | Cliente CLI leve para o agente de IA CopperPilot focado em design eletrônico e layout automatizado de placas PCB. |
 | **Craft Anything** | [storytold/craft-anything](https://github.com/storytold/craft-anything) | Agente que entende como qualquer software funciona a partir de uma URL e recria sua própria versão. |
 | **CrewAI** | [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI) | Framework para orquestração de equipes autônomas de agentes de IA colaborativos. |
 | **Deer-Flow** | [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | Framework de Deep Research e fluxos multi-agente de pesquisa profunda da ByteDance. |
 | **Dify** | [langgenius/dify](https://github.com/langgenius/dify) | Plataforma de desenvolvimento de aplicações de IA e agentes com interface visual, RAG e observabilidade. |
 | **Dyad** | [dyad-sh/dyad](https://github.com/dyad-sh/dyad) | Construtor local de aplicações web com IA no seu próprio computador, sem vendor lock-in. |
-| **Elephant-Goldfish Model (EGM)** | [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) | Plugin open-source do Google para design e revisão de arquitetura com agentes: o Elefante retém o contexto do projeto enquanto os revisores Peixinho-Dourado avaliam sem viés histórico para expor premissas ocultas e pontos cegos. |
 | **Fabric** | [danielmiessler/Fabric](https://github.com/danielmiessler/Fabric) | Framework modular open-source para potencializar a produtividade humana com IA através de prompts e padrões pré-configurados. |
 | **floorplan** | [haydenschmitty/floorplan](https://github.com/haydenschmitty/floorplan) | Mapeamento visual e interativo da arquitetura de bases de código gerado via Claude e Codex. |
 | **Flowise** | [FlowiseAI/Flowise](https://github.com/FlowiseAI/Flowise) | Interface visual baseada em nós para construir e orquestrar agentes de IA e pipelines de LLM. |
@@ -108,16 +106,14 @@
 | **Gitingest** | [cyclotruc/gitingest](https://github.com/cyclotruc/gitingest) | Converte a estrutura e código de qualquer repo GitHub em prompt otimizado para LLMs. |
 | **Goose** | [aaif-goose/goose](https://github.com/aaif-goose/goose) | Agente de IA autônomo on-machine da Block para automação de tarefas complexas e execução de código. |
 | **Graphify** | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | Converte qualquer codebase, documentação e schemas em um grafo de conhecimento consultável para coding agents. |
-| **hallmark** | [Nutlope/hallmark](https://github.com/Nutlope/hallmark) | Anti-AI-slop design skill for Claude Code, Cursor, and Codex. |
-| **humanizer** | [blader/humanizer](https://github.com/blader/humanizer) | Agent skill that removes signs of AI-generated writing from text |
 | **Improve** | [shadcn/improve](https://github.com/shadcn/improve) | Usa modelos de alto nível para auditar código e traçar planos de execução estruturados para modelos mais baratos. |
 | **JCode** | [1jehuang/jcode](https://github.com/1jehuang/jcode) | Ambiente de execução (harness) de alta performance e baixo consumo de RAM para agentes de codificação autônomos. |
 | **Langflow** | [langflow-ai/langflow](https://github.com/langflow-ai/langflow) | Interface visual baseada em nós para prototipagem e orquestração de fluxos complexos de IA e RAG. |
-| **last30days-skill** | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary |
 | **lemo-opuscar** | [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) | Framework de agentes autônomos para veículos autônomos e tarefas robóticas em tempo real. |
 | **LifeOS** | [danielmiessler/LifeOS](https://github.com/danielmiessler/LifeOS) | Harness de IA com abordagem hill-climbing para conduzir objetivos e otimizar rotinas de trabalho e vida pessoal. |
 | **Local Deep Research** | [LearningCircuit/local-deep-research](https://github.com/LearningCircuit/local-deep-research) | Agente de pesquisa profunda (Deep Research) operando 100% local com modelos abertos (Qwen, Llama) sem enviar dados para a nuvem. |
 | **Loop Engineering** | [cobusgreyling/loop-engineering](https://github.com/cobusgreyling/loop-engineering) | Padrões e ferramentas CLI (loop-audit, loop-init, loop-cost) para engenharia e orquestração de loops de agentes de código. |
+| **Magpie** | [yetone/magpie](https://github.com/yetone/magpie) | Faz pool de todos os planos de IA que você assina (Claude, ChatGPT, Copilot, GLM) alternando automaticamente ao atingir limites. |
 | **Mem0** | [mem0ai/mem0](https://github.com/mem0ai/mem0) | Camada de memória adaptativa e persistente para agentes de IA e chatbots. |
 | **MemPalace** | [MemPalace/mempalace](https://github.com/MemPalace/mempalace) | Sistema de memória de longo prazo para agentes de IA com alta pontuação em benchmarks de persistência e recuperação. |
 | **Mercury Agent** | [cosmicstack-labs/mercury-agent](https://github.com/cosmicstack-labs/mercury-agent) | Agente autônomo com controle granular de permissões de ferramentas, orçamentos estritos de tokens e operação contínua 24/7 com suporte a múltiplos canais (CLI, Telegram). |
@@ -125,11 +121,11 @@
 | **MiroFish** | [nikmcfly/MiroFish-Offline](https://github.com/nikmcfly/MiroFish-Offline) | Motor de simulação e previsão multi-agente em ambiente sandbox digital com Neo4j e Ollama. |
 | **morphic** | [miurla/morphic](https://github.com/miurla/morphic) | Motor de busca inteligente com IA generativa e interface dinâmica para respostas enriquecidas. |
 | **Multica** | [multica-io/multica](https://github.com/multica-io/multica) | Plataforma e ambiente para desenvolvimento de agentes de software autônomos. |
+| **Nod** | [n8n-io/nod](https://github.com/n8n-io/nod) | Agente pessoal open-source com computador próprio que lê e-mails, agenda, gera briefs de reuniões, redige follow-ups e acompanha faturas. |
 | **Open-LLM-VTuber** | [Open-LLM-VTuber/Open-LLM-VTuber](https://github.com/Open-LLM-VTuber/Open-LLM-VTuber) | Interação por voz hands-free em tempo real com qualquer LLM local integrado a avatar Live2D responsivo e interrupção natural. |
 | **OpenCode** | [anomalyco/opencode](https://github.com/anomalyco/opencode) | Assistente e agente de código open-source operando diretamente no terminal, projetado para automação de tarefas de desenvolvimento, refatoração e execução paralela de comandos. |
 | **OpenCode Manager** | [chriswritescode-dev/opencode-manager](https://github.com/chriswritescode-dev/opencode-manager) | Centro de comando auto-hospedado para OpenCode: sessões, git, terminal e agendamentos via web. |
 | **OpenDots** | [CopilotKit/opendots](https://github.com/CopilotKit/opendots) | Espaço de trabalho para colegas de equipe de IA colaborativos e autônomos que operam 24/7 atendendo chamadas de voz, trocando mensagens de texto e executando ações em canais do Slack. |
-| **opengame** | [nexu-io/opengame](https://github.com/nexu-io/opengame) | The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more). |
 | **OpenHands** | [All-Hands-AI/OpenHands](https://github.com/All-Hands-AI/OpenHands) | Plataforma open-source de agentes autônomos para desenvolvimento de software (antigo OpenDevin). |
 | **OpenMAIC** | [THU-MAIC/OpenMAIC](https://github.com/THU-MAIC/OpenMAIC) | Open Multi-Agent Interactive Classroom: ecossistema imersivo de aprendizado e colaboração com múltiplos agentes. |
 | **OpenMausBot** | [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot) | Alternativa open-source ao Grok Bot e agentes com máquina virtual e ambiente interativo integrado. |
@@ -138,19 +134,10 @@
 | **Orca** | [stablyai/orca](https://github.com/stablyai/orca) | Plataforma para gerenciamento e orquestração de frotas de coding agents (Claude Code, Grok, etc.) com isolamento por worktree e suporte desktop, mobile e nuvem. |
 | **paperclip** | [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | App open-source para gestão, visualização e orquestração de múltiplos agentes de IA no ambiente de trabalho. |
 | **Parallel Code** | [johannesjo/parallel-code](https://github.com/johannesjo/parallel-code) | Run Claude Code, Codex, and Gemini side by side — each in      its own git worktree |
-| **Ponytail** | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | Harness e prompt de sistema para agentes de codificação pensarem com minimalismo e evitar complexidade excessiva. |
 | **Pullfrog** | [pullfrog/pullfrog](https://github.com/pullfrog/pullfrog) | Bot em GitHub Actions que analisa PRs, responde revisões e corrige falhas de CI. |
-| **reference-to-game** | [gokayfem/reference-to-game](https://github.com/gokayfem/reference-to-game) | Input-agnostic reference-to-game skill: preserve style and colors while building playable games. Includes tools, fal asset workflows and four Three.js examples. |
-| **Repowise** | [repowise-dev/repowise](https://github.com/repowise-dev/repowise) | Inteligência e saúde de base de código via MCP: detecção de código morto, métricas git e documentação automática. |
 | **Ruflo** | [ruvnet/ruflo](https://github.com/ruvnet/ruflo) | Harness corporativo para enxames multi-agente com memória adaptativa contínua, inteligência auto-evolutiva e integração nativa com Claude Code e Codex. |
-| **Scientific Agent Skills** | [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | Biblioteca líder com mais de 170 skills e 100+ bases de dados científicas (biologia, química, medicina) para transformar agentes em pesquisadores autônomos. |
-| **Skills for Engineers** | [mattpocock/skills](https://github.com/mattpocock/skills) | Conjunto de skills e workflows diretos para coding agents mantidos no diretório .agents. |
-| **Skills Janitor** | [khendzel/skills-janitor](https://github.com/khendzel/skills-janitor) | Utilitário estilo Tinder para Claude Code e Codex: detecta skills e MCP servers não utilizados que poluem o contexto e remove com segurança. |
-| **Superpowers** | [obra/superpowers](https://github.com/obra/superpowers) | Framework de fluxos disciplinados para coding agents (planejamento, TDD e revisão sistemática). |
 | **SWE-agent** | [princeton-nlp/SWE-agent](https://github.com/princeton-nlp/SWE-agent) | Agente autônomo da Princeton que resolve bugs e issues reais no GitHub. |
 | **TencentDB Agent Memory** | [TencentCloud/TencentDB-Agent-Memory](https://github.com/TencentCloud/TencentDB-Agent-Memory) | Hub corporativo de memória para agentes de IA com gestão unificada de histórico de chat, skills e grafo de código. |
-| **ui-ux-pro-max-skill** | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | An AI skill that provides design intelligence for building professional UI/UX across multiple platforms. |
-| **unslop** | [heydamir/unslop](https://github.com/heydamir/unslop) | A Claude skill that turns vibecoded, AI-looking UI into a designed interface |
 | **Vindex** | [vaibhav-space/vindex](https://github.com/vaibhav-space/vindex) | Open-source video compiler that turns videos into structured knowledge for AI agents. |
 
 ---
@@ -164,6 +151,7 @@
 |---|---|---|
 | **AirLLM** | [lyogavin/airllm](https://github.com/lyogavin/airllm) | Permite executar modelos LLM gigantes (70B+) em GPUs comuns com pouca VRAM via streaming de camadas. |
 | **Awesome LLM Token Optimization** | [pleasedodisturb/awesome-llm-token-optimization](https://github.com/pleasedodisturb/awesome-llm-token-optimization) | Curadoria completa de técnicas, ferramentas, compressão de contexto e estratégias para redução drástica de custos de tokens e inferência em LLMs. |
+| **Basalt** | [jesdga95/basalt](https://github.com/jesdga95/basalt) | Engine local de inferência de LLMs otimizada para GPUs NVIDIA Blackwell com offloading inteligente do excedente para a RAM do sistema. |
 | **Building LLM Apps From Scratch** | [hamzafarooq/building-llm-applications-from-scratch](https://github.com/hamzafarooq/building-llm-applications-from-scratch) | Código e slides práticos para implementar arquiteturas e aplicações completas baseadas em LLMs do zero. |
 | **Colibri** | [JustVugg/colibri](https://github.com/JustVugg/colibri) | Engine em C puro para rodar modelos gigantes (744B MoE) em laptops via streaming de disco. |
 | **DSPy** | [stanfordnlp/dspy](https://github.com/stanfordnlp/dspy) | Framework revolucionário para programar e otimizar pipelines de LLMs e agentes de forma determinística em vez de apenas criar prompts manuais. |
@@ -206,39 +194,40 @@
 |---|---|---|
 | **4D-Humans** | [shubham-goel/4D-Humans](https://github.com/shubham-goel/4D-Humans) | Reconstrução de poses e silhuetas humanas 3D no tempo a partir de vídeos comuns. |
 | **blender** | [blender/blender](https://github.com/blender/blender) | A mais consagrada suíte open-source para modelagem 3D, animação, simulação e renderização. |
-| **BlendRelay MCP** | [shefq/blendrelay-mcp](https://github.com/shefq/blendrelay-mcp) | Add-on e servidor MCP para Blender que permite rabiscar ideias na viewport e guiar edições 3D com prompts e referências. |
 | **ClearCam** | [roryclear/clearcam](https://github.com/roryclear/clearcam) | Adiciona detecção de objetos, rastreamento, notificações mobile e busca com IA a qualquer câmera de segurança. |
 | **Detectron2** | [facebookresearch/detectron2](https://github.com/facebookresearch/detectron2) | Plataforma de visão computacional da Meta para detecção de objetos de ponta, segmentação de instâncias e segmentação panóptica. |
 | **Diffusers** | [huggingface/diffusers](https://github.com/huggingface/diffusers) | A biblioteca padrão da indústria para modelos de difusão de imagem, áudio e vídeo da Hugging Face. |
 | **EasyMocap** | [zju3dv/EasyMocap](https://github.com/zju3dv/EasyMocap) | Sistema avançado de captura de movimento (MoCap) e reconstrução 3D de poses humanas sem marcadores. |
 | **EchoMimic** | [BadToBest/EchoMimic](https://github.com/BadToBest/EchoMimic) | Geração de animações de retrato realistas sincronizadas com áudio e pontos de referência facial. |
-| **Effekseer** | [effekseer/Effekseer](https://github.com/effekseer/Effekseer) | Ferramenta visual de criação de efeitos de partículas (VFX) 2D/3D em tempo real para jogos e simulações. |
 | **FLUX.2** | [black-forest-labs/flux2](https://github.com/black-forest-labs/flux2) | Repositório oficial de inferência dos modelos de geração e edição visual de última geração FLUX.2 da Black Forest Labs. |
 | **Fooocus** | [lllyasviel/Fooocus](https://github.com/lllyasviel/Fooocus) | Interface simplificada e otimizada para geração de imagens de alta qualidade com SDXL (alternativa local ao Midjourney). |
 | **freemocap** | [freemocap/freemocap](https://github.com/freemocap/freemocap) | Sistema open-source de captura de movimento (MoCap) 3D corporal sem marcadores usando câmeras comuns. |
 | **gods-eye-view** | [bilawalsidhu/gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view) | Simulador de satélite espião em 3D no navegador com visualização e tracking de dados geoespaciais em tempo real. |
+| **Hunyuan3D 2.1** | [Tencent-Hunyuan/Hunyuan3D-2.1](https://github.com/Tencent-Hunyuan/Hunyuan3D-2.1) | Geração de ativos 3D de alta fidelidade com materiais e texturas PBR prontas para produção a partir de imagens. |
 | **Hunyuan3D-2** | [Tencent-Hunyuan/Hunyuan3D-2](https://github.com/Tencent-Hunyuan/Hunyuan3D-2) | Modelos de difusão 3D em larga escala da Tencent para gerar ativos 3D com geometria e texturas de alta resolução a partir de imagens. |
+| **HunyuanWorld 1.0** | [Tencent-Hunyuan/HunyuanWorld-1.0](https://github.com/Tencent-Hunyuan/HunyuanWorld-1.0) | Framework da Tencent para gerar mundos 3D imersivos, interativos e exploráveis a partir de texto ou imagem. |
+| **HY-Motion 1.0** | [Tencent-Hunyuan/HY-Motion-1.0](https://github.com/Tencent-Hunyuan/HY-Motion-1.0) | Modelo de geração de movimentos humanos e animação 3D de personagens a partir de texto. |
 | **idol-sdk** | [speridlabs/idol-sdk](https://github.com/speridlabs/idol-sdk) | Idol: a single image to 3D Gaussians. Inference SDK and demo. |
 | **img2threejs** | [img2threejs/img2threejs](https://github.com/img2threejs/img2threejs) | Rebuild the object in a reference image as a code-only, procedural Three.js model. |
-| **JoltPhysics** | [jrouwe/JoltPhysics](https://github.com/jrouwe/JoltPhysics) | A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West and Death Stranding 2. |
 | **LivePortrait** | [KwaiVGI/LivePortrait](https://github.com/KwaiVGI/LivePortrait) | Anima retratos e fotos estáticas reproduzindo expressões faciais e movimentos de vídeo de referência. |
-| **MCP for Blender** | [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) | Plugin e servidor MCP para controlar o Blender 3D diretamente via LLMs (criação de cenas, materiais e renderização por prompt). |
 | **mediapipe** | [google-ai-edge/mediapipe](https://github.com/google-ai-edge/mediapipe) | Soluções de ML da Google para visão computacional em tempo real: pose, rastreamento facial e mãos. |
-| **meshoptimizer** | [zeux/meshoptimizer](https://github.com/zeux/meshoptimizer) | Mesh optimization library that makes meshes smaller and faster to render |
 | **mmpose** | [open-mmlab/mmpose](https://github.com/open-mmlab/mmpose) | Toolbox avançada da OpenMMLab para estimativa de pose 2D e 3D humana e de objetos. |
+| **Modly** | [lightningpixel/modly](https://github.com/lightningpixel/modly) | Aplicativo desktop open-source para gerar modelos 3D localmente a partir de imagens ou prompts de texto. |
 | **Nerfstudio** | [nerfstudio-project/nerfstudio](https://github.com/nerfstudio-project/nerfstudio) | Estúdio modular e colaborativo para criar, treinar e explorar cenas 3D a partir de fotos e vídeos usando NeRFs. |
+| **OpenCV** | [opencv/opencv](https://github.com/opencv/opencv) | A biblioteca open-source padrão da indústria para visão computacional, processamento de imagem e aprendizado de máquina em tempo real. |
 | **openvdb** | [AcademySoftwareFoundation/openvdb](https://github.com/AcademySoftwareFoundation/openvdb) | Padrão da indústria cinematográfica da Academy para armazenamento e manipulação eficiente de dados volumétricos e simulações 3D. |
-| **Pixel-art Gaussian Splat** | [cobanov/pixelart-gaussiansplat](https://github.com/cobanov/pixelart-gaussiansplat) | Visualizador e conversor de modelos 3D para Gaussian Splatting em estética pixel-art diretamente no navegador com Three.js. |
-| **recastnavigation** | [recastnavigation/recastnavigation](https://github.com/recastnavigation/recastnavigation) | Industry-standard navigation-mesh toolset for games |
+| **PartPacker** | [NVlabs/PartPacker](https://github.com/NVlabs/PartPacker) | Geração eficiente de objetos 3D separados por partes usando Dual Volume Packing (NVIDIA Labs). |
+| **Pixal3D** | [TencentARC/Pixal3D](https://github.com/TencentARC/Pixal3D) | Modelo de geração 3D alinhada por pixel a partir de imagens (SIGGRAPH 2026). |
 | **RuView** | [ruvnet/RuView](https://github.com/ruvnet/RuView) | Transforma sinais Wi-Fi em inteligência espacial em tempo real, presença e monitoramento sem câmeras. |
 | **SadTalker** | [OpenTalker/SadTalker](https://github.com/OpenTalker/SadTalker) | Produz vídeos de cabeças falantes (Talking Heads) a partir de uma foto e um áudio de voz. |
+| **SAM 3D Objects** | [facebookresearch/sam-3d-objects](https://github.com/facebookresearch/sam-3d-objects) | Modelo da Meta AI para segmentação e reconstrução de objetos 3D a partir de imagens. |
 | **Sculta (ex-Forma)** | [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | Engine de modelagem 3D B-rep headless em Rust (~1.2 MB) com CLI e servidor MCP para agentes de IA gerarem peças 3D. |
 | **ShaderAgent** | [VAST-AI-Research/ShaderAgent](https://github.com/VAST-AI-Research/ShaderAgent) | Agente autônomo para geração e edição procedural de materiais e shaders no Blender. |
-| **spritefusion-sprite-normals** | [Hugo-Dz/spritefusion-sprite-normals](https://github.com/Hugo-Dz/spritefusion-sprite-normals) | Ferramenta em Rust para geração automática de normal maps com iluminação dinâmica para sprites 2D e spritesheets de jogos. |
-| **Terrain3D** | [TokisanGames/Terrain3D](https://github.com/TokisanGames/Terrain3D) | A high performance, editable terrain system for Godot 4. |
+| **TAPNet** | [google-deepmind/tapnet](https://github.com/google-deepmind/tapnet) | Tracking Any Point (TAP) do Google DeepMind para rastreamento denso de pontos em vídeos com alta precisão. |
 | **tfjs-models** | [tensorflow/tfjs-models](https://github.com/tensorflow/tfjs-models) | Modelos pré-treinados de visão computacional e pose para execução ultra-rápida no navegador com TF.js. |
 | **TRELLIS.2** | [microsoft/TRELLIS.2](https://github.com/microsoft/TRELLIS.2) | Modelo de ponta da Microsoft para geração de ativos 3D de alta fidelidade a partir de imagens e texto. |
 | **TripoSR** | [VAST-AI-Research/TripoSR](https://github.com/VAST-AI-Research/TripoSR) | Modelo rápido de reconstrução 3D capaz de gerar uma malha 3D completa a partir de uma única foto. |
+| **UniRig** | [VAST-AI-Research/UniRig](https://github.com/VAST-AI-Research/UniRig) | Modelo universal de auto-rigging 3D capaz de gerar esqueletos e pesos de skinning para diversos tipos de malhas. |
 | **Unlimited OCR** | [baidu/Unlimited-OCR](https://github.com/baidu/Unlimited-OCR) | Solução avançada de OCR e parsing da Baidu projetada para leitura one-shot de documentos extensos e complexos. |
 | **Upscayl** | [upscayl/upscayl](https://github.com/upscayl/upscayl) | Upscaler de imagens e fotos via inteligência artificial gratuito e de código aberto para desktop (macOS, Linux e Windows), com múltiplos modelos de super-resolução. |
 | **WiFi DensePose** | [superstar1225/DensePose_from_WiFi](https://github.com/superstar1225/DensePose_from_WiFi) | Rastreia a posição e postura corporal de pessoas através de paredes utilizando interferência de sinal Wi-Fi. |
@@ -290,6 +279,7 @@
 | **friction** | [friction2d/friction](https://github.com/friction2d/friction) | Ferramenta open-source e leve para motion graphics vetoriais e animação gráfica em tempo real. |
 | **Gallery-dl** | [mikf/gallery-dl](https://github.com/mikf/gallery-dl) | Utilitário de linha de comando para download automatizado de galerias completas de imagens de dezenas de plataformas e fóruns. |
 | **Ghost Downloader 3** | [XiaoYouChR/Ghost-Downloader-3](https://github.com/XiaoYouChR/Ghost-Downloader-3) | Gerenciador e acelerador de download modular de código aberto com suporte a múltiplos protocolos. |
+| **Hex** | [anomalyco/hex](https://github.com/anomalyco/hex) | Ferramenta de ditado por voz 100% local para Mac, Windows e Linux: segure uma tecla, fale e o texto é digitado em qualquer app. |
 | **HyperFrames** | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | Framework de renderização determinística que transforma código web e animações em vídeo MP4. |
 | **Hypit** | [hypit-ai/hypit](https://github.com/hypit-ai/hypit) | Pega vídeos de referência de alta performance e clona sua estrutura em código editável por IA. |
 | **Kokoro** | [hexgrad/kokoro](https://github.com/hexgrad/kokoro) | Modelo de síntese de voz (TTS) ultra-rápido, natural e de alta precisão com apenas 82M parâmetros. |
@@ -297,7 +287,6 @@
 | **MoneyPrinterTurbo** | [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | Automação completa para geração de vídeos curtos em alta resolução para TikTok, Shorts e Reels com um único clique a partir de temas ou palavras-chave. |
 | **MoneyPrinterV2** | [FujiwaraChoki/MoneyPrinterV2](https://github.com/FujiwaraChoki/MoneyPrinterV2) | Gerador automatizado de vídeos curtos (Shorts/Reels) com narração, legendas e B-roll por IA. |
 | **moonshine** | [moonshine-ai/moonshine](https://github.com/moonshine-ai/moonshine) | Modelo ultra-rápido e otimizado de Speech-to-Text (ASR) para execução local em dispositivos de borda. |
-| **Motion Educator** | [zeative/motion-educator](https://github.com/zeative/motion-educator) | Skill de agente e motor de renderização para criação de vídeos educativos técnicos estilo teardown 3D via código. |
 | **Natron** | [NatronGitHub/Natron](https://github.com/NatronGitHub/Natron) | Compositor de efeitos visuais (VFX) e motion graphics baseado em nós, alternativa open-source ao After Effects e Nuke. |
 | **Open-Generative-AI** | [Anil-matcha/Open-Generative-AI](https://github.com/Anil-matcha/Open-Generative-AI) | Estúdio de código aberto para geração e manipulação de mídia, imagens e vídeos com múltiplos modelos. |
 | **OpenChatCut** | [0xsline/OpenChatCut](https://github.com/0xsline/OpenChatCut) | Editor de vídeo conversacional open-source com timeline multi-faixas, MCP e renderização Remotion. |
@@ -313,10 +302,10 @@
 | **Rea-Video** | [JuneYaooo/rea-video](https://github.com/JuneYaooo/rea-video) | Engenharia reversa de vídeos frame a frame: indica se é filmado, gerado por IA ou código e como recriar. |
 | **remotion** | [remotion-dev/remotion](https://github.com/remotion-dev/remotion) | Criação e renderização programática de vídeos com React, TypeScript e web standards. |
 | **Short Video Factory** | [YILS-LIN/short-video-factory](https://github.com/YILS-LIN/short-video-factory) | Ferramenta desktop de edição em lote e geração automática de vídeos curtos com IA para marketing e redes. |
+| **Snow Shot** | [mg-chao/snow-shot](https://github.com/mg-chao/snow-shot) | Utilitário open-source de captura de tela (com scroll), marcação, OCR embutido e gravação de tela/GIF. |
 | **spotDL** | [spotDL/spotify-downloader](https://github.com/spotDL/spotify-downloader) | Ferramenta CLI de alta performance para baixar músicas, álbuns e playlists inteiras do Spotify em MP3/FLAC com metadados oficiais, letras e capa em alta resolução embutidos. |
 | **Stable Diffusion Videos** | [nateraw/stable-diffusion-videos](https://github.com/nateraw/stable-diffusion-videos) | Criação programática de vídeos fluidos através da interpolação no espaço latente com modelos Stable Diffusion. |
 | **synfig** | [synfig/synfig](https://github.com/synfig/synfig) | Suíte profissional de animação vetorial 2D de alta fidelidade com suporte a interpolação temporal de quadros. |
-| **Video Shotcraft** | [Vincentwei1021/video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) | AI video skill para Claude Code & Codex — vídeos de produto cinematográficos com Remotion. |
 | **VoiceStudio** | [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | Suíte open-source e 100% local com mais de 78 mil estrelas para clonagem de voz, design vocal, dublagem de vídeos, ditado e geração de audiobooks em mais de 640 idiomas. |
 | **VoxCPM** | [OpenBMB/VoxCPM](https://github.com/OpenBMB/VoxCPM) | Modelo de síntese de voz (TTS) de última geração sem tokenizador para clonagem de voz ultra-realista e fala multilíngue com alta expressividade. |
 | **Whisper** | [openai/whisper](https://github.com/openai/whisper) | Modelo de reconhecimento e transcrição de fala em áudio e múltiplos idiomas de alta precisão. |
@@ -332,8 +321,6 @@
 | Projeto | Repositório Oficial | Descrição |
 |---|---|---|
 | **animation-handbook** | [matinmonshizadeh/animation-handbook](https://github.com/matinmonshizadeh/animation-handbook) | 176 web animation techniques, each a live demo with plain settings and a ready-made prompt for your AI assistant. No dependencies, no build step. |
-| **Archify** | [tt-a1i/archify](https://github.com/tt-a1i/archify) | Skill de agente para geração de diagramas de arquitetura, fluxo e ciclo de vida em HTML interativo com animações. |
-| **Diagram Design** | [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | Design editorial e estruturado de 42 tipos de diagramas em HTML + SVG nativo para Claude Code, Codex, Cursor e agentes de IA sem depender de Mermaid. |
 | **DrawDB** | [drawdb-io/drawdb](https://github.com/drawdb-io/drawdb) | Modelador de diagramas Entidade-Relacionamento (ERD) direto no navegador com exportação SQL. |
 | **Excalidraw** | [excalidraw/excalidraw](https://github.com/excalidraw/excalidraw) | Quadro branco virtual infinito para diagramação e colaboração visual com estilo desenhado à mão. |
 | **figcraft** | [storytold/figcraft](https://github.com/storytold/figcraft) | FigCraft: interface design and prototyping; an open-source, clean-room reimplementation of collaborative design workflows in pure Rust |
@@ -364,7 +351,7 @@
 | **Design Patterns in Swift** | [ochococo/Design-Patterns-In-Swift](https://github.com/ochococo/Design-Patterns-In-Swift) | Implementação prática e idiomática dos 23 padrões de projeto (GoF) em Swift 5.0. |
 | **dex2jar** | [pxb1988/dex2jar](https://github.com/pxb1988/dex2jar) | Ferramentas essenciais para trabalhar com arquivos Android .dex e converter para classes Java (.class / .jar). |
 | **docker-android** | [HQarroum/docker-android](https://github.com/HQarroum/docker-android) | Imagem Docker personalizável que roda emuladores Android completos como um microserviço. |
-| **Expo Skills** | [expo/skills](https://github.com/expo/skills) | Coleção de skills oficiais para coding agents (Claude Code, Cursor) desenvolverem e depurarem projetos Expo e React Native. |
+| **Homedroid** | [sudiptacmd/homedroid](https://github.com/sudiptacmd/homedroid) | Transforma um smartphone Android antigo em servidor doméstico (SSH, Jellyfin, hospedagem web e backup de fotos) sem precisar de root. |
 | **httpsms** | [NdoleStudio/httpsms](https://github.com/NdoleStudio/httpsms) | Send and receive SMS messages using your Android phone programmatically via a simple HTTP API with end to end encryption supported. |
 | **iOS Lead Interview Guide** | [shobhakartiwari/iOS_Lead_Interview](https://github.com/shobhakartiwari/iOS_Lead_Interview) | Guia técnico avançado de arquitetura, concorrência, memória e perguntas para entrevistas de liderança iOS. |
 | **IOSSecuritySuite** | [securing/IOSSecuritySuite](https://github.com/securing/IOSSecuritySuite) | Biblioteca open-source em Swift para segurança mobile: detecção de jailbreak, anti-debug, hooks e integridade. |
@@ -394,7 +381,6 @@
 | **AiSOC** | [beenuar/AiSOC](https://github.com/beenuar/AiSOC) | Centro de Operações de Segurança (SOC) autônomo com IA para triagem de alertas e resposta a incidentes. |
 | **amass** | [owasp-amass/amass](https://github.com/owasp-amass/amass) | In-depth attack surface mapping and asset discovery |
 | **angr** | [angr/angr](https://github.com/angr/angr) | A powerful and user-friendly binary analysis platform! |
-| **Anthropic Cybersecurity Skills** | [liptonj-eng/anthropic-cybersecurity-skills](https://github.com/liptonj-eng/anthropic-cybersecurity-skills) | Mais de 730 skills estruturadas de cibersegurança e pentest mapeadas pelo MITRE ATT&CK para agentes autônomos. |
 | **APTSimulator** | [NextronSystems/APTSimulator](https://github.com/NextronSystems/APTSimulator) | Conjunto de ferramentas para simulação de ataques APT e validação de defesas de endpoints. |
 | **ARTEX** | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | Actively maintained ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0. |
 | **Atomic Red Team** | [redcanaryco/atomic-red-team](https://github.com/redcanaryco/atomic-red-team) | Biblioteca de testes automatizados e simulações de adversários de alta precisão mapeada diretamente na matriz MITRE ATT&CK para validação de segurança. |
@@ -423,9 +409,9 @@
 | **gau** | [lc/gau](https://github.com/lc/gau) | Fetch known URLs from AlienVault's Open Threat Exchange, the Wayback Machine, and Common Crawl. |
 | **Ghidra** | [NationalSecurityAgency/ghidra](https://github.com/NationalSecurityAgency/ghidra) | Ghidra is a software reverse engineering (SRE) framework |
 | **GHunt** | [mxrch/GHunt](https://github.com/mxrch/GHunt) | 🕵️‍♂️ Offensive Google framework. |
-| **GitHub Security Lab Skills** | [GitHubSecurityLab/skills](https://github.com/GitHubSecurityLab/skills) | Skills oficiais do GitHub Security Lab para pesquisa de segurança e descoberta automatizada de vulnerabilidades. |
 | **Gobuster** | [OJ/gobuster](https://github.com/OJ/gobuster) | Directory/File, DNS and VHost busting tool written in Go |
 | **h4cker** | [The-Art-of-Hacking/h4cker](https://github.com/The-Art-of-Hacking/h4cker) | Repositório massivo de Omar Santos com milhares de referências para ethical hacking, pentest, CTF e defesa. |
+| **HackTricks** | [HackTricks-wiki/hacktricks](https://github.com/HackTricks-wiki/hacktricks) | Enciclopédia open-source de referência com técnicas de pentest, escalada de privilégios, cloud e cibersegurança ofensiva. |
 | **Hashcat** | [hashcat/hashcat](https://github.com/hashcat/hashcat) | World's fastest and most advanced password recovery utility |
 | **Hayabusa Rules** | [Yamato-Security/hayabusa-rules](https://github.com/Yamato-Security/hayabusa-rules) | Regras Sigma com curadoria para análise forense ágil e threat hunting em logs de eventos do Windows. |
 | **Impacket** | [fortra/impacket](https://github.com/fortra/impacket) | Impacket is a collection of Python classes for working with network protocols. |
@@ -451,17 +437,15 @@
 | **ParamSpider** | [devanshbatham/ParamSpider](https://github.com/devanshbatham/ParamSpider) |  Mining URLs from dark corners of Web Archives for bug hunting/fuzzing/further probing  |
 | **PayloadsAllTheThings** | [swisskyrepo/PayloadsAllTheThings](https://github.com/swisskyrepo/PayloadsAllTheThings) | A list of useful payloads and bypass for Web Application Security and Pentest/CTF |
 | **PEASS-ng** | [peass-ng/PEASS-ng](https://github.com/peass-ng/PEASS-ng) | PEASS - Privilege Escalation Awesome Scripts SUITE (with colors) |
+| **PentAGI** | [vxcontrol/pentagi](https://github.com/vxcontrol/pentagi) | Sistema totalmente autônomo de agentes de IA capaz de executar testes de intrusão (pentest) complexos em ambientes controlados. |
 | **PhoneInfoga** | [sundowndev/phoneinfoga](https://github.com/sundowndev/phoneinfoga) | Ferramenta avançada para escaneamento e rastreamento de informações sobre números de telefone. |
 | **Promptfoo** | [promptfoo/promptfoo](https://github.com/promptfoo/promptfoo) | Plataforma para red teaming, testes de segurança e pentest em LLMs, prompts, agentes e RAGs, usada pela OpenAI e Anthropic. |
 | **Pwdb-Public** | [FlameOfIgnis/Pwdb-Public](https://github.com/FlameOfIgnis/Pwdb-Public) | Dataset e utilitários para análise forense e auditoria de credenciais vazadas em pentest defensivo. |
 | **Quark Engine** | [ev-flow/quark-engine](https://github.com/ev-flow/quark-engine) | Quark Engine |
-| **Rea** | [morluto/rea](https://github.com/morluto/rea) | Engenharia reversa automatizada com agentes de IA, capaz de dissecar desde comportamento de aplicações até descompilação de binários nativos. |
-| **Reverse Skill** | [zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill) | Pacote de habilidades de engenharia reversa e pentest com roteamento de IA para Claude Code, Cursor, Cline e Kiro. |
 | **Rizin** | [rizinorg/rizin](https://github.com/rizinorg/rizin) | UNIX-like reverse engineering framework and command-line toolset. |
 | **Rubeus** | [GhostPack/Rubeus](https://github.com/GhostPack/Rubeus) | Trying to tame the three-headed dog. |
 | **Seatbelt** | [GhostPack/Seatbelt](https://github.com/GhostPack/Seatbelt) | Seatbelt is a C# project that performs a number of security oriented host-survey "safety checks" relevant from both offensive and defensive security perspectives. |
 | **SecLists** | [danielmiessler/SecLists](https://github.com/danielmiessler/SecLists) | SecLists is the security tester's companion. It's a collection of multiple types of lists used during security assessments, collected in one place. List types include usernames, passwords, URLs, sensitive data patterns, fuzzing payloads, web shells, and many more. |
-| **Security Audit Skill** | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | Agent skill oficial da Cloudflare para coding agents realizarem auditorias automatizadas de segurança de ponta a ponta com achados estruturados e verificáveis. |
 | **SharpHound** | [SpecterOps/SharpHound](https://github.com/SpecterOps/SharpHound) | Coletor oficial em C# de informações e relacionamentos de segurança do Active Directory para o BloodHound. |
 | **Sherlock** | [sherlock-project/sherlock](https://github.com/sherlock-project/sherlock) | Localiza perfis e contas de um mesmo nome de usuário em centenas de redes sociais simultaneamente. |
 | **Sigma** | [SigmaHQ/sigma](https://github.com/SigmaHQ/sigma) | Padrão genérico e aberto de assinaturas de detecção de ameaças aplicável a múltiplos mecanismos SIEM (Splunk, Elastic, QRadar, Wazuh). |
@@ -502,7 +486,6 @@
 | **ccusage** | [ccusage/ccusage](https://github.com/ccusage/ccusage) | Ferramenta CLI interativa para monitorar em tempo real o consumo de tokens, custos acumulados e limites de uso do Claude Code e assistentes de IA. |
 | **CherryUSB** | [cherry-embedded/CherryUSB](https://github.com/cherry-embedded/CherryUSB) | Stack USB Host/Device portátil, de alta performance e tamanho reduzido para microcontroladores. |
 | **Code-Server** | [coder/code-server](https://github.com/coder/code-server) | Execute o VS Code completo diretamente no navegador em qualquer servidor remoto e acesse seu ambiente de desenvolvimento de qualquer lugar. |
-| **Cubian** | [cubieplayer/Cubian](https://github.com/cubieplayer/Cubian) | Distribuição Linux otimizada para placas de computação embarcada Cubieboard com suporte a módulos de hardware. |
 | **Daytona** | [daytonaio/daytona](https://github.com/daytonaio/daytona) | Gerenciador de ambientes de desenvolvimento padronizados e workspaces seguros (alternativa ao GitHub Codespaces). |
 | **DBX** | [t8y2/dbx](https://github.com/t8y2/dbx) | Cliente de banco de dados ultrarrápido em Rust (15-20 MB), compatível com 70+ bancos, IA e MCP. |
 | **developer-roadmap** | [nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap) | Guias visuais e trilhas interativas de aprendizado para desenvolvedores de frontend, backend, DevOps e IA. |
@@ -559,7 +542,6 @@
 | **Arr-scripts** | [RandomNinjaAtk/arr-scripts](https://github.com/RandomNinjaAtk/arr-scripts) | Scripts de automação e integração para containers e gerenciadores de mídia da família *arr. |
 | **Awesome Harness Engineering** | [yenanjing/awesome-harness-engineering](https://github.com/yenanjing/awesome-harness-engineering) | Guia com mais de 80 repositórios sobre engenharia de testes, harnesses de avaliação de agentes e frameworks de CI/CD. |
 | **Coolify** | [coollabsio/coolify](https://github.com/coollabsio/coolify) | Plataforma self-hosted tudo-em-um para gerenciar deploys de apps, bancos de dados e serviços (alternativa ao Heroku/Vercel). |
-| **core** | [openremote/core](https://github.com/openremote/core) | Plataforma 100% open-source de IoT com gestão de dispositivos, automação por regras e dashboards. |
 | **Dagu** | [dagu-org/dagu](https://github.com/dagu-org/dagu) | Orquestrador leve e database-free para rodar DAGs declarativas em YAML; alternativa direta ao Airflow e Cron. |
 | **docetl** | [ucbepic/docetl](https://github.com/ucbepic/docetl) | Sistema da UC Berkeley para reescrita agêntica e execução otimizada de queries sobre documentos complexos. |
 | **Evolution API** | [evolution-foundation/evolution-api](https://github.com/evolution-foundation/evolution-api) | API open-source para integração com WhatsApp com conectores nativos para Typebot, Chatwoot, Dify, n8n e OpenAI. |
@@ -567,10 +549,8 @@
 | **Fleetbase** | [fleetbase/fleetbase](https://github.com/fleetbase/fleetbase) | Sistema operacional modular open-source para gestão de frotas, entregas e supply chain. |
 | **Floci** | [floci-io/floci](https://github.com/floci-io/floci) | Emulador local de serviços AWS leve, rápido e gratuito, servindo como alternativa open-source ao LocalStack. |
 | **FreeDomain** | [DigitalPlatDev/FreeDomain](https://github.com/DigitalPlatDev/FreeDomain) | Plataforma e recursos práticos para registro gratuito de domínios com suporte a nameservers customizados e guias de DNS. |
-| **Home Assistant MCP** | [homeassistant-ai/ha-mcp](https://github.com/homeassistant-ai/ha-mcp) | Servidor MCP para configurar e automatizar o Home Assistant via Claude, ChatGPT e assistentes de IA. |
 | **Homelab GitOps IaC** | [Mafyuh/iac](https://github.com/Mafyuh/iac) | Exemplo completo de Infrastructure as Code (IaC) orientada a GitOps para infraestrutura e servidores locais. |
 | **leapp** | [Noovolari/leapp](https://github.com/Noovolari/leapp) | Gerenciador desktop seguro para credenciais e acessos temporários em AWS, Azure e GCP. |
-| **LocalThings** | [mbillow/localthings](https://github.com/mbillow/localthings) | Controle local de eletrodomésticos Samsung via Home Assistant sem depender da nuvem SmartThings. |
 | **Nango** | [NangoHQ/nango](https://github.com/NangoHQ/nango) | Plataforma de infraestrutura de integrações e autenticação OAuth unificada para conectar agentes de IA e aplicações a mais de 1.000 APIs externas. |
 | **NetBox** | [netbox-community/netbox](https://github.com/netbox-community/netbox) | A principal ferramenta de documentação e fonte de verdade (DCIM/IPAM) para redes de computadores. |
 | **ppt-master** | [hugohe3/ppt-master](https://github.com/hugohe3/ppt-master) | AI turns documents or topics into real, native PowerPoint decks. |
@@ -589,11 +569,13 @@
 |---|---|---|---|
 | **9Drive** | [zenhosta/9drive](https://github.com/zenhosta/9drive) | `Google One, Dropbox Plus` | Gateway de armazenamento web self-hosted que conecta múltiplas contas do Google Drive em um único painel virtual, unificando cotas e roteando uploads para onde houver espaço livre. |
 | **Actual Budget** | [actualbudget/actual](https://github.com/actualbudget/actual) | `SaaS Proprietário` | Aplicativo de finanças pessoais e orçamento local-first com sincronização opcional (substituto open-source ao YNAB). |
+| **AFFiNE** | [toeverything/AFFiNE](https://github.com/toeverything/AFFiNE) | `Notion / Miro` | Workspace open-source local-first que combina documentos, bases de conhecimento e quadro branco infinito. |
 | **Anytype** | [anyproto/anytype-ts](https://github.com/anyproto/anytype-ts) | `` | Espaço de trabalho local e criptografado para notas, tarefas e grafos de conhecimento com arquitetura P2P. |
 | **Apache Cloudberry** | [apache/cloudberry](https://github.com/apache/cloudberry) | `Greenplum, Snowflake` | Banco de dados analítico de processamento massivo paralelo (MPP) maduro e open-source para Big Data e Data Warehouses. |
 | **AppFlowy** | [AppFlowy-IO/AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) | `Notion` | Espaço de trabalho seguro e local para notas, quadros Kanban e documentação. |
 | **ArchiveBox** | [ArchiveBox/ArchiveBox](https://github.com/ArchiveBox/ArchiveBox) | `Wayback Machine, Pocket, Pinboard` | Solução completa e auto-hospedada de arquivamento web (salva páginas, PDFs, HTML, mídias e capturas com replay offline). |
 | **Audiobookshelf** | [advplyr/audiobookshelf](https://github.com/advplyr/audiobookshelf) | `Audible` | Servidor auto-hospedado para organizar e ouvir audiolivros e podcasts (alternativa ao Audible). |
+| **BookOrbit** | [bookorbit/bookorbit](https://github.com/bookorbit/bookorbit) | `Audible / Kindle Cloud` | Biblioteca pessoal self-hosted de e-books, PDFs, HQs e audiobooks com sync Kobo/KOReader, metas de leitura e resumos por IA. |
 | **Cal.com** | [calcom/cal.com](https://github.com/calcom/cal.com) | `Calendly` | Plataforma completa de agendamento de eventos e reuniões com integrações de calendário (alternativa ao Calendly). |
 | **Cap** | [CapSoftware/Cap](https://github.com/CapSoftware/Cap) | `Loom` | Gravador de tela open-source leve e compartilhável instantaneamente. |
 | **ChangeDetection.io** | [dgtlmoon/changedetection.io](https://github.com/dgtlmoon/changedetection.io) | `Visualping, Distill.io` | Ferramenta self-hosted para monitoramento contínuo de alterações em páginas web, quedas de preço e alertas de estoque em tempo real. |
@@ -603,13 +585,14 @@
 | **Docmost** | [docmost/docmost](https://github.com/docmost/docmost) | `Notion e confluence` | Wiki e plataforma de documentação colaborativa em tempo real para times (alternativa ao Notion e Confluence). |
 | **EdgeEver** | [edgeever/edgeever](https://github.com/edgeever/edgeever) | `Evernote` | Aplicativo de anotações em três colunas que roda na infraestrutura gratuita da Cloudflare. |
 | **FileCodeBox** | [vastsa/FileCodeBox](https://github.com/vastsa/FileCodeBox) | `SaaS Proprietário` | Compartilhamento anônimo e temporário de arquivos e textos via código ou QR code estilo locker. |
+| **Flectar Mail** | [flectar/mail](https://github.com/flectar/mail) | `Superhuman / Thunderbird` | Cliente de e-mail nativo ultraleve (~20 MB de RAM em idle) focado em velocidade extrema. |
 | **Frappe CRM** | [frappe/crm](https://github.com/frappe/crm) | `HubSpot / Pipedrive` | CRM open-source moderno, completo e self-hosted para gestão de leads, funil de vendas e atendimento. |
 | **Ghost** | [TryGhost/Ghost](https://github.com/TryGhost/Ghost) | `SaaS Proprietário` | Plataforma open-source profissional de publicação independente, newsletters e blogs, alternativa ao Substack e Medium. |
 | **graphic-walker** | [Kanaries/graphic-walker](https://github.com/Kanaries/graphic-walker) | `Tableau` | An open source alternative to Tableau. Embeddable visual analytic |
 | **Haven** | [ancsemi/Haven](https://github.com/ancsemi/Haven) | `SaaS Proprietário` | Chat privado e auto-hospedado sem nuvem, sem telemetria e sem Big Tech (alternativa ao Discord). |
-| **Home Assistant** | [home-assistant/core](https://github.com/home-assistant/core) | `` | O principal ecossistema de automação residencial de código aberto focado em controle local e privacidade. |
 | **Immich** | [immich-app/immich](https://github.com/immich-app/immich) | `Google Fotos` | Backup de fotos com reconhecimento facial, mapas e pesquisa sem custos de nuvem. |
 | **inbox-zero** | [elie222/inbox-zero](https://github.com/elie222/inbox-zero) | `Superhuman` | The world's best AI personal assistant for email. Open source app to help you reach inbox zero fast. |
+| **Infisical** | [Infisical/infisical](https://github.com/Infisical/infisical) | `HashiCorp Vault / Doppler` | Plataforma open-source e self-hosted para gerenciar segredos, chaves de API, certificados e variáveis de ambiente com segurança. |
 | **invoiceninja** | [invoiceninja/invoiceninja](https://github.com/invoiceninja/invoiceninja) | `SaaS Proprietário` | Plataforma completa de faturamento, controle de horas e cobrança de clientes, alternativa ao FreshBooks e QuickBooks. |
 | **iSponsorBlockTV** | [dmunozv04/iSponsorBlockTV](https://github.com/dmunozv04/iSponsorBlockTV) | `SaaS Proprietário` | Cliente SponsorBlock para pular anúncios e segmentos patrocinados do YouTube diretamente na Smart TV e Apple TV. |
 | **Jellyfin** | [jellyfin/jellyfin](https://github.com/jellyfin/jellyfin) | `Plex, Emby` | Servidor de streaming de mídia self-hosted 100% gratuito e open-source para organizar e transmitir filmes, séries e músicas para qualquer dispositivo. |
@@ -621,10 +604,10 @@
 | **mailflare** | [hieunc229/mailflare](https://github.com/hieunc229/mailflare) | `Google Workspace / Superhuman` | Email for professionals and teams |
 | **Maybe Finance** | [maybe-finance/maybe](https://github.com/maybe-finance/maybe) | `Copilot / Monarch Money` | Aplicativo open-source e auto-hospedado de gestão financeira pessoal e controle de patrimônio. |
 | **Memos** | [usememos/memos](https://github.com/usememos/memos) | `` | Ambiente leve para anotações rápidas e microblogging com total privacidade e auto-hospedagem. |
+| **metabase** | [metabase/metabase](https://github.com/metabase/metabase) | `Power BI / Looker` | A ferramenta de BI open-source mais simples e poderosa para criar gráficos, painéis e consultas SQL em equipe. |
 | **n8n** | [n8n-io/n8n](https://github.com/n8n-io/n8n) | `Zapier / Make` | Plataforma de automação visual de fluxos de trabalho com centenas de integrações. |
 | **NocoDB** | [nocodb/nocodb](https://github.com/nocodb/nocodb) | `Airtable` | Transforma qualquer banco de dados relacional (MySQL, Postgres, etc.) em interface de planilha inteligente (alternativa ao Airtable). |
 | **NZBdav** | [nzbdav/nzbdav](https://github.com/nzbdav/nzbdav) | `Armazenamento local` | Monta arquivos do Usenet como unidade virtual para streaming no Sonarr/Radarr. |
-| **Oomwoo** | [makerspet/oomwoo](https://github.com/makerspet/oomwoo) | `iRobot Roomba, Roborock` | Aspirador robô totalmente open-source com navegação LiDAR SLAM, ROS2, ESP32, Raspberry Pi e integração nativa com o Home Assistant para automação residencial livre de nuvem proprietária. |
 | **Open SaaS** | [wasp-lang/open-saas](https://github.com/wasp-lang/open-saas) | `SaaS Boilerplates pagos ($200+)` | Boilerplate full-stack 100% gratuito (React, NodeJS, Prisma, Stripe) com autenticação, pagamentos, tarefas em background e suporte nativo a agentes de IA. |
 | **OpenPanel** | [openpanel-dev/openpanel](https://github.com/openpanel-dev/openpanel) | `Mixpanel, Amplitude` | Plataforma self-hosted de analytics de produto e tráfego web moderna e focada em privacidade, alternativa direta ao Mixpanel e Amplitude. |
 | **OpenUU** | [onekb/OpenUU](https://github.com/onekb/OpenUU) | `AnyDesk / Parsec` | App de acesso remoto que faz streaming de janelas individuais de aplicativos a até 60 FPS com áudio, clipboard e transferência de arquivos. |
@@ -649,12 +632,14 @@
 | **strapi** | [strapi/strapi](https://github.com/strapi/strapi) | `SaaS Proprietário` | Headless CMS open-source líder, alternativa self-hosted a soluções pagas como Contentful e Sanity. |
 | **streambert** | [truelockmc/streambert](https://github.com/truelockmc/streambert) | `Stremio / Popcorn Time` | A cross-platform Electron Desktop App to stream and download any Movie, TV Series or Anime in the World. Zero Ads and Tracking |
 | **Supabase** | [supabase/supabase](https://github.com/supabase/supabase) | `Firebase` | Plataforma de backend completa com PostgreSQL, autenticação, realtime e storage (alternativa ao Firebase). |
+| **superset** | [apache/superset](https://github.com/apache/superset) | `Tableau / Power BI / Looker` | Plataforma líder da Apache para Business Intelligence, exploração interativa de grandes volumes de dados e dashboards. |
 | **Suwayomi-Server** | [Suwayomi/Suwayomi-Server](https://github.com/Suwayomi/Suwayomi-Server) | `Apps pagos de leitura` | Servidor e cliente desktop multiplataforma para leitura de mangás e quadrinhos baseado na arquitetura Tachiyomi. |
 | **TREK** | [liketrek/TREK](https://github.com/liketrek/TREK) | `TripIt / Notion` | Planejador de viagens e roteiros auto-hospedado com mapas interativos, colaboração em tempo real e orçamentos. |
 | **Twenty** | [twentyhq/twenty](https://github.com/twentyhq/twenty) | `Salesforce / HubSpot` | CRM moderno de código aberto projetado para a era da IA, altamente customizável e auto-hospedado. |
 | **Typebot** | [baptisteArno/typebot.io](https://github.com/baptisteArno/typebot.io) | `Typeform / Manychat` | Construtor visual open-source e self-hosted de chatbots conversacionais com integração a WhatsApp, webhooks e OpenAI. |
 | **Umami** | [umami-software/umami](https://github.com/umami-software/umami) | `Google Analytics` | Analytics de sites simples, rápido, em conformidade com a LGPD e sem coletar dados invasivos. |
 | **univer** | [dream-num/univer](https://github.com/dream-num/univer) | `Google Sheets / Microsoft Excel SDK` | Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core. |
+| **Uptime Kuma** | [louislam/uptime-kuma](https://github.com/louislam/uptime-kuma) | `Pingdom / Better Stack / Datadog` | Monitoramento self-hosted elegante (HTTP, TCP, DNS, Docker) com páginas de status próprias e alertas em 90+ serviços. |
 | **Vaultwarden** | [dani-garcia/vaultwarden](https://github.com/dani-garcia/vaultwarden) | `1Password / LastPass` | Servidor alternativo em Rust compatível com todos os clientes oficiais do Bitwarden. |
 | **VERT** | [VERT-sh/VERT](https://github.com/VERT-sh/VERT) | `CloudConvert, iLovePDF` | Conversor universal de arquivos local-first em WebAssembly; converte documentos, imagens e áudio direto no navegador sem depender de nuvem. |
 | **Vikunja** | [go-vikunja/vikunja](https://github.com/go-vikunja/vikunja) | `SaaS Proprietário` | Gerenciador completo de tarefas, listas e projetos auto-hospedável com visão Kanban, Gantt e tabela (substituto ao Todoist). |
@@ -673,25 +658,20 @@
 | Projeto | Repositório Oficial | Descrição |
 |---|---|---|
 | **AI Job Search** | [ai-job-search-dev/ai-job-search](https://github.com/ai-job-search-dev/ai-job-search) | Framework autônomo baseado no Claude Code para busca de empregos e automação de candidaturas: avalia vagas, personaliza currículos, redige cartas e prepara entrevistas. |
-| **AI Marketing Skills** | [ericosiu/ai-marketing-skills](https://github.com/ericosiu/ai-marketing-skills) | Conjunto de skills de marketing com IA para experimentos de crescimento, pipelines de vendas e copy. |
 | **AutoHedge** | [The-Swarm-Corporation/AutoHedge](https://github.com/The-Swarm-Corporation/AutoHedge) | Framework de inteligência de enxame multi-agente para análise automatizada de mercado financeiro e trading. |
 | **Awesome Quant** | [wilsonfreitas/awesome-quant](https://github.com/wilsonfreitas/awesome-quant) | Curadoria abrangente de bibliotecas, pacotes e recursos em Python, R e C++ para Finanças Quantitativas e trading algorítmico. |
 | **BambooAI** | [pgalko/BambooAI](https://github.com/pgalko/BambooAI) | Workbench de análise de dados com IA transparente, mostrando passo a passo e reproduzibilidade. |
 | **check-if-email-exists** | [reacherhq/check-if-email-exists](https://github.com/reacherhq/check-if-email-exists) | Validador e verificador de existência de e-mails em Rust com backend HTTP, testando MX, SMTP e sintaxe sem enviar mensagens reais. |
-| **Claude Ads** | [AgriciDaniel/claude-ads](https://github.com/AgriciDaniel/claude-ads) | Skill para o Claude auditar contas de anúncios (Google, Meta, etc.), detectar desperdícios e sugerir melhorias. |
-| **claude-trading-skills** | [tradermonty/claude-trading-skills](https://github.com/tradermonty/claude-trading-skills) | Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development. |
 | **Dittofeed** | [dittofeed/dittofeed](https://github.com/dittofeed/dittofeed) | Plataforma open-source de automação de marketing, jornadas de engajamento e mensageria transacional. |
 | **Fincept Terminal** | [Fincept-Corporation/FinceptTerminal](https://github.com/Fincept-Corporation/FinceptTerminal) | Terminal financeiro desktop com dados de mercado, relatórios de pesquisa e alternativas ao Bloomberg. |
 | **FinRL** | [AI4Finance-Foundation/FinRL](https://github.com/AI4Finance-Foundation/FinRL) | Framework para treinamento de agentes de trading algorítmico usando aprendizado por reforço. |
-| **Founder Skill** | [Jakeschincariol/founder-skill](https://github.com/Jakeschincariol/founder-skill) | 11 skills para Claude testarem modelos de negócio antes do lançamento. |
 | **GeoLibre** | [opengeos/GeoLibre](https://github.com/opengeos/GeoLibre) | Plataforma GIS cloud-native leve para visualização, exploração e análise de dados geoespaciais. |
 | **Google Timeline Visualizer** | [manolotis/google-timeline-visualizer](https://github.com/manolotis/google-timeline-visualizer) | Dashboard interativo para mapear viagens e trajetos exportados do histórico do Google Maps. |
 | **Lago** | [getlago/lago](https://github.com/getlago/lago) | API e plataforma open-source de billing, medição de uso e faturamento baseado em consumo (alternativa ao Stripe Billing). |
-| **Marketing Skills** | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | Coleção de skills de marketing (CRO, copywriting, SEO e growth) para Claude Code e agentes de IA. |
 | **Open-SEO** | [every-app/open-seo](https://github.com/every-app/open-seo) | Suíte open-source para auditoria técnica de SEO, análise de palavras-chave e ranqueamento (alternativa ao Semrush). |
 | **OpenTerminal** | [ErTasselli/OpenTerminal](https://github.com/ErTasselli/OpenTerminal) | Dashboard interativo de inteligência e trading financeiro no estilo terminal clássico, operando integralmente com dados públicos de mercado sem chaves pagas ou assinaturas. |
 | **Social Media Agent** | [langchain-ai/social-media-agent](https://github.com/langchain-ai/social-media-agent) | Agente autônomo com LangGraph para curadoria, criação e agendamento de publicações em múltiplas redes sociais. |
-| **Social Media Research Skills** | [ScrapeCreators/social-media-research-skills](https://github.com/ScrapeCreators/social-media-research-skills) | Skills para agentes de IA realizarem pesquisa de mercado, análise de tendências e mineração de comentários em redes sociais. |
+| **Surprise** | [NicolasHug/Surprise](https://github.com/NicolasHug/Surprise) | Biblioteca Python de machine learning especializada em construção, avaliação e benchmarking de sistemas de recomendação. |
 | **trading-terminal** | [Superior-Trade/trading-terminal](https://github.com/Superior-Trade/trading-terminal) | Terminal de trading autônomo com IA para Hyperliquid e estratégias validadas em Freqtrade. |
 | **TradingAgents** | [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents) | Framework multi-agente para trading quantitativo onde equipes autônomas de LLMs colaboram para analisar fundamentos, gráficos técnicos e risco. |
 | **Vibe-Trading** | [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) | Agente autônomo pessoal de trading algorítmico baseado em LLMs com análise multimodal de sentimento de mercado e execução. |
@@ -714,6 +694,109 @@
 | **SearXNG** | [searxng/searxng](https://github.com/searxng/searxng) | Metabuscador de internet livre e auto-hospedável que agrega resultados de dezenas de serviços sem rastrear nem traçar perfis. |
 | **Syncthing** | [syncthing/syncthing](https://github.com/syncthing/syncthing) | Sincronização contínua e criptografada de arquivos entre dispositivos de ponta a ponta sem servidores centrais. |
 | **uBlock Origin** | [gorhill/uBlock](https://github.com/gorhill/uBlock) | Bloqueador de elementos e propagandas altamente eficiente em uso de memória e CPU. |
+
+---
+
+<a id="categoria-14"></a>
+### 14. 🦾 Robótica, Hardware, IoT & Automação Residencial
+
+*Frameworks de robótica, simulação física, firmwares embarcados (ESP32/Arduino), design de PCB e automação residencial open-source.*
+
+| Projeto | Repositório Oficial | Descrição |
+|---|---|---|
+| **ALOHA Sim** | [google-deepmind/aloha_sim](https://github.com/google-deepmind/aloha_sim) | Coleção de tarefas de manipulação bimanual de mesa (tabletop) simuladas em MuJoCo para pesquisa de robótica. |
+| **Arduino ESP32** | [espressif/arduino-esp32](https://github.com/espressif/arduino-esp32) | Core oficial da Espressif para programar toda a família de microcontroladores ESP32 (Wi-Fi/BLE) no ecossistema Arduino. |
+| **Arduino IDE** | [arduino/arduino-ide](https://github.com/arduino/arduino-ide) | IDE open-source oficial Arduino 2.x para desenvolvimento, depuração e upload de firmware em placas embarcadas. |
+| **core** | [openremote/core](https://github.com/openremote/core) | Plataforma 100% open-source de IoT com gestão de dispositivos, automação por regras e dashboards. |
+| **Cubian** | [cubieplayer/Cubian](https://github.com/cubieplayer/Cubian) | Distribuição Linux otimizada para placas de computação embarcada Cubieboard com suporte a módulos de hardware. |
+| **dm_control** | [google-deepmind/dm_control](https://github.com/google-deepmind/dm_control) | Stack de software do Google DeepMind para simulação física e ambientes de aprendizado por reforço baseados em MuJoCo. |
+| **Gemini Robotics SDK** | [google-deepmind/gemini-robotics-sdk](https://github.com/google-deepmind/gemini-robotics-sdk) | SDK oficial do Google DeepMind para integrar modelos Gemini Robotics em workflows de controle e percepção robótica. |
+| **Home Assistant** | [home-assistant/core](https://github.com/home-assistant/core) | O principal ecossistema de automação residencial de código aberto focado em controle local e privacidade. |
+| **KiCad** | [KiCad/kicad-source-mirror](https://github.com/KiCad/kicad-source-mirror) | Suíte open-source profissional de automação de design eletrônico (EDA) para esquemáticos e placas de circuito impresso (PCB). |
+| **LeRobot** | [huggingface/lerobot](https://github.com/huggingface/lerobot) | Biblioteca da Hugging Face que democratiza IA para robótica com modelos, datasets e pipelines ponta a ponta para robôs reais. |
+| **LocalThings** | [mbillow/localthings](https://github.com/mbillow/localthings) | Controle local de eletrodomésticos Samsung via Home Assistant sem depender da nuvem SmartThings. |
+| **MicroPython** | [micropython/micropython](https://github.com/micropython/micropython) | Implementação enxuta e eficiente de Python 3 projetada para rodar diretamente em microcontroladores e sistemas embarcados. |
+| **MuJoCo** | [google-deepmind/mujoco](https://github.com/google-deepmind/mujoco) | Motor de simulação física multi-juntas de alta precisão do Google DeepMind, referência global em robótica e controle. |
+| **MuJoCo Menagerie** | [google-deepmind/mujoco_menagerie](https://github.com/google-deepmind/mujoco_menagerie) | Coleção oficial de modelos 3D e descrições físicas de alta qualidade de robôs comerciais e acadêmicos para o MuJoCo. |
+| **MuJoCo MPC** | [google-deepmind/mujoco_mpc](https://github.com/google-deepmind/mujoco_mpc) | Ferramenta interativa para síntese de comportamento robótico em tempo real com controle preditivo (MPC) no MuJoCo. |
+| **MuJoCo Playground** | [google-deepmind/mujoco_playground](https://github.com/google-deepmind/mujoco_playground) | Biblioteca open-source do Google DeepMind para treinar e transferir políticas de robótica em simulação acelerada por GPU (sim-to-real). |
+| **MuJoCo Warp** | [google-deepmind/mujoco_warp](https://github.com/google-deepmind/mujoco_warp) | Versão acelerada por GPU do simulador MuJoCo usando NVIDIA Warp para treinamento massivamente paralelo de robôs. |
+| **Oomwoo** | [makerspet/oomwoo](https://github.com/makerspet/oomwoo) | Aspirador robô totalmente open-source com navegação LiDAR SLAM, ROS2, ESP32, Raspberry Pi e integração nativa com o Home Assistant para automação residencial livre de nuvem proprietária. |
+| **Open X-Embodiment** | [google-deepmind/open_x_embodiment](https://github.com/google-deepmind/open_x_embodiment) | Iniciativa e datasets abertos do Google DeepMind reunindo demonstrações de múltiplos robôs para modelos generalistas de robótica. |
+| **ROS 2** | [ros2/ros2](https://github.com/ros2/ros2) | Robot Operating System 2: meta-sistema operacional padrão da indústria para arquitetura, comunicação e controle de robôs. |
+| **Scrypted** | [koush/scrypted](https://github.com/koush/scrypted) | Plataforma de alto desempenho para integrar e automatizar câmeras de segurança com detecção de objetos por IA, NVR e HomeKit. |
+| **SimpleFOC** | [simplefoc/Arduino-FOC](https://github.com/simplefoc/Arduino-FOC) | Biblioteca Arduino de controle orientado por campo (FOC) para motores BLDC e de passo em projetos de robótica. |
+| **SO-ARM100** | [TheRobotStudio/SO-ARM100](https://github.com/TheRobotStudio/SO-ARM100) | Braço robótico open-source de baixo custo (impressão 3D + servos) amplamente usado com LeRobot para treinar políticas de IA. |
+
+---
+
+<a id="categoria-15"></a>
+### 15. 🎮 Game Dev, Engines & Física 3D
+
+*Motores de física, terrenos, otimização de malhas, VFX, sprites e agentes voltados ao desenvolvimento de jogos.*
+
+| Projeto | Repositório Oficial | Descrição |
+|---|---|---|
+| **Claude Code Game Studios** | [Donchitos/Claude-Code-Game-Studios](https://github.com/Donchitos/Claude-Code-Game-Studios) | Transforma o Claude Code em um estúdio completo de desenvolvimento de jogos com 49 agentes de IA e 72 workflow skills. |
+| **Effekseer** | [effekseer/Effekseer](https://github.com/effekseer/Effekseer) | Ferramenta visual de criação de efeitos de partículas (VFX) 2D/3D em tempo real para jogos e simulações. |
+| **JoltPhysics** | [jrouwe/JoltPhysics](https://github.com/jrouwe/JoltPhysics) | A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West and Death Stranding 2. |
+| **meshoptimizer** | [zeux/meshoptimizer](https://github.com/zeux/meshoptimizer) | Mesh optimization library that makes meshes smaller and faster to render |
+| **opengame** | [nexu-io/opengame](https://github.com/nexu-io/opengame) | The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more). |
+| **Pixel-art Gaussian Splat** | [cobanov/pixelart-gaussiansplat](https://github.com/cobanov/pixelart-gaussiansplat) | Visualizador e conversor de modelos 3D para Gaussian Splatting em estética pixel-art diretamente no navegador com Three.js. |
+| **recastnavigation** | [recastnavigation/recastnavigation](https://github.com/recastnavigation/recastnavigation) | Industry-standard navigation-mesh toolset for games |
+| **reference-to-game** | [gokayfem/reference-to-game](https://github.com/gokayfem/reference-to-game) | Input-agnostic reference-to-game skill: preserve style and colors while building playable games. Includes tools, fal asset workflows and four Three.js examples. |
+| **spritefusion-sprite-normals** | [Hugo-Dz/spritefusion-sprite-normals](https://github.com/Hugo-Dz/spritefusion-sprite-normals) | Ferramenta em Rust para geração automática de normal maps com iluminação dinâmica para sprites 2D e spritesheets de jogos. |
+| **Terrain3D** | [TokisanGames/Terrain3D](https://github.com/TokisanGames/Terrain3D) | A high performance, editable terrain system for Godot 4. |
+
+---
+
+<a id="categoria-16"></a>
+### 16. 🧩 Skills, Plugins & Servidores MCP
+
+*Extensões, bibliotecas de skills, plugins e servidores Model Context Protocol (MCP) prontos para turbinar Claude Code, Cursor, Codex e outros agentes.*
+
+| Projeto | Repositório Oficial | Descrição |
+|---|---|---|
+| **Agent-Skills** | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | Biblioteca padronizada de habilidades de engenharia prontas para produção para agentes de código (Claude Code, Cursor, Antigravity). |
+| **AI Marketing Skills** | [ericosiu/ai-marketing-skills](https://github.com/ericosiu/ai-marketing-skills) | Conjunto de skills de marketing com IA para experimentos de crescimento, pipelines de vendas e copy. |
+| **Anatomy** | [wheresryan22/anatomy](https://github.com/wheresryan22/anatomy) | Agent Skill especializada em gerar ilustrações isométricas interativas e detalhadas de arquiteturas complexas, diagramas de sistemas e máquinas em SVG e WebGL. |
+| **Anthropic Cybersecurity Skills** | [liptonj-eng/anthropic-cybersecurity-skills](https://github.com/liptonj-eng/anthropic-cybersecurity-skills) | Mais de 730 skills estruturadas de cibersegurança e pentest mapeadas pelo MITRE ATT&CK para agentes autônomos. |
+| **Archify** | [tt-a1i/archify](https://github.com/tt-a1i/archify) | Skill de agente para geração de diagramas de arquitetura, fluxo e ciclo de vida em HTML interativo com animações. |
+| **Billion Context** | [ranxianglei/billion-context](https://github.com/ranxianglei/billion-context) | Plugin de compressão extrema de contexto para sessões de meses com bilhões de tokens em coding assistants. |
+| **BlendRelay MCP** | [shefq/blendrelay-mcp](https://github.com/shefq/blendrelay-mcp) | Add-on e servidor MCP para Blender que permite rabiscar ideias na viewport e guiar edições 3D com prompts e referências. |
+| **Book-to-Skill** | [virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill) | Converte livros e manuais extensos em skills estruturadas e acionáveis para agentes de IA. |
+| **Caveman** | [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) | Compressão e redução viral de tokens de contexto para coding agents (why use many token when few token do trick). |
+| **Claude Ads** | [AgriciDaniel/claude-ads](https://github.com/AgriciDaniel/claude-ads) | Skill para o Claude auditar contas de anúncios (Google, Meta, etc.), detectar desperdícios e sugerir melhorias. |
+| **Claude-BugHunter** | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | Pacote com 85 skills de bug bounty e red-team para Claude Code construído a partir de 681 relatórios reais de vulnerabilidades. |
+| **claude-trading-skills** | [tradermonty/claude-trading-skills](https://github.com/tradermonty/claude-trading-skills) | Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development. |
+| **Context Mode** | [mksglu/context-mode](https://github.com/mksglu/context-mode) | Otimizador de janela de contexto para agentes via MCP e hooks, reduzindo drasticamente o consumo de tokens de ferramentas. |
+| **Diagram Design** | [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | Design editorial e estruturado de 42 tipos de diagramas em HTML + SVG nativo para Claude Code, Codex, Cursor e agentes de IA sem depender de Mermaid. |
+| **Elephant-Goldfish Model (EGM)** | [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) | Plugin open-source do Google para design e revisão de arquitetura com agentes: o Elefante retém o contexto do projeto enquanto os revisores Peixinho-Dourado avaliam sem viés histórico para expor premissas ocultas e pontos cegos. |
+| **Expo Skills** | [expo/skills](https://github.com/expo/skills) | Coleção de skills oficiais para coding agents (Claude Code, Cursor) desenvolverem e depurarem projetos Expo e React Native. |
+| **Founder Skill** | [Jakeschincariol/founder-skill](https://github.com/Jakeschincariol/founder-skill) | 11 skills para Claude testarem modelos de negócio antes do lançamento. |
+| **GitHub Security Lab Skills** | [GitHubSecurityLab/skills](https://github.com/GitHubSecurityLab/skills) | Skills oficiais do GitHub Security Lab para pesquisa de segurança e descoberta automatizada de vulnerabilidades. |
+| **hallmark** | [Nutlope/hallmark](https://github.com/Nutlope/hallmark) | Anti-AI-slop design skill for Claude Code, Cursor, and Codex. |
+| **HexStrike AI** | [0x4m4/hexstrike-ai](https://github.com/0x4m4/hexstrike-ai) | Servidor MCP avançado que conecta agentes de IA diretamente a ferramentas de segurança ofensiva e pentest. |
+| **Home Assistant MCP** | [homeassistant-ai/ha-mcp](https://github.com/homeassistant-ai/ha-mcp) | Servidor MCP para configurar e automatizar o Home Assistant via Claude, ChatGPT e assistentes de IA. |
+| **humanizer** | [blader/humanizer](https://github.com/blader/humanizer) | Agent skill that removes signs of AI-generated writing from text |
+| **last30days-skill** | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary |
+| **Marketing Skills** | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | Coleção de skills de marketing (CRO, copywriting, SEO e growth) para Claude Code e agentes de IA. |
+| **MCP for Blender** | [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) | Plugin e servidor MCP para controlar o Blender 3D diretamente via LLMs (criação de cenas, materiais e renderização por prompt). |
+| **Motion Educator** | [zeative/motion-educator](https://github.com/zeative/motion-educator) | Skill de agente e motor de renderização para criação de vídeos educativos técnicos estilo teardown 3D via código. |
+| **Ponytail** | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | Harness e prompt de sistema para agentes de codificação pensarem com minimalismo e evitar complexidade excessiva. |
+| **Rea** | [morluto/rea](https://github.com/morluto/rea) | Engenharia reversa automatizada com agentes de IA, capaz de dissecar desde comportamento de aplicações até descompilação de binários nativos. |
+| **Repowise** | [repowise-dev/repowise](https://github.com/repowise-dev/repowise) | Inteligência e saúde de base de código via MCP: detecção de código morto, métricas git e documentação automática. |
+| **Reverse Skill** | [zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill) | Pacote de habilidades de engenharia reversa e pentest com roteamento de IA para Claude Code, Cursor, Cline e Kiro. |
+| **Robotics Antigravity Plugin** | [google-deepmind/robotics-antigravity-plugin](https://github.com/google-deepmind/robotics-antigravity-plugin) | Plugin oficial do Google DeepMind com skills para fluxos agênticos de robótica em simulação e hardware real. |
+| **Scientific Agent Skills** | [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | Biblioteca líder com mais de 170 skills e 100+ bases de dados científicas (biologia, química, medicina) para transformar agentes em pesquisadores autônomos. |
+| **Security Audit Skill** | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | Agent skill oficial da Cloudflare para coding agents realizarem auditorias automatizadas de segurança de ponta a ponta com achados estruturados e verificáveis. |
+| **Skills for Engineers** | [mattpocock/skills](https://github.com/mattpocock/skills) | Conjunto de skills e workflows diretos para coding agents mantidos no diretório .agents. |
+| **Skills Janitor** | [khendzel/skills-janitor](https://github.com/khendzel/skills-janitor) | Utilitário estilo Tinder para Claude Code e Codex: detecta skills e MCP servers não utilizados que poluem o contexto e remove com segurança. |
+| **Social Media Research Skills** | [ScrapeCreators/social-media-research-skills](https://github.com/ScrapeCreators/social-media-research-skills) | Skills para agentes de IA realizarem pesquisa de mercado, análise de tendências e mineração de comentários em redes sociais. |
+| **Superpowers** | [obra/superpowers](https://github.com/obra/superpowers) | Framework de fluxos disciplinados para coding agents (planejamento, TDD e revisão sistemática). |
+| **ui-ux-pro-max-skill** | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | An AI skill that provides design intelligence for building professional UI/UX across multiple platforms. |
+| **unslop** | [heydamir/unslop](https://github.com/heydamir/unslop) | A Claude skill that turns vibecoded, AI-looking UI into a designed interface |
+| **Video Shotcraft** | [Vincentwei1021/video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) | AI video skill para Claude Code & Codex — vídeos de produto cinematográficos com Remotion. |
 
 ---
 
