@@ -149,6 +149,7 @@
 
 | Projeto | Repositório Oficial | Descrição |
 |---|---|---|
+| **ai-panel** | [ai-dashboad/ai-panel](https://github.com/ai-dashboad/ai-panel) | Gateway de API de IA auto-hospedado, licenciado sob MIT e escrito em Go (Kratos) e React. Compatível com OpenAI e Anthropic, com conversão entre protocolos, pool de chaves upstream e failover automático, limites RPM/TPM e cobrança pré-paga por uso. |
 | **AirLLM** | [lyogavin/airllm](https://github.com/lyogavin/airllm) | Permite executar modelos LLM gigantes (70B+) em GPUs comuns com pouca VRAM via streaming de camadas. |
 | **Awesome LLM Token Optimization** | [pleasedodisturb/awesome-llm-token-optimization](https://github.com/pleasedodisturb/awesome-llm-token-optimization) | Curadoria completa de técnicas, ferramentas, compressão de contexto e estratégias para redução drástica de custos de tokens e inferência em LLMs. |
 | **Basalt** | [jesdga95/basalt](https://github.com/jesdga95/basalt) | Engine local de inferência de LLMs otimizada para GPUs NVIDIA Blackwell com offloading inteligente do excedente para a RAM do sistema. |
