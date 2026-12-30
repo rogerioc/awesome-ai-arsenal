@@ -545,6 +545,7 @@
 | **Dagu** | [dagu-org/dagu](https://github.com/dagu-org/dagu) | Orquestrador leve e database-free para rodar DAGs declarativas em YAML; alternativa direta ao Airflow e Cron. |
 | **docetl** | [ucbepic/docetl](https://github.com/ucbepic/docetl) | Sistema da UC Berkeley para reescrita agêntica e execução otimizada de queries sobre documentos complexos. |
 | **Evolution API** | [evolution-foundation/evolution-api](https://github.com/evolution-foundation/evolution-api) | API open-source para integração com WhatsApp com conectores nativos para Typebot, Chatwoot, Dify, n8n e OpenAI. |
+| **fast-artifact** | [zipline-ci/fast-artifact](https://github.com/zipline-ci/fast-artifact) | Substitutos mais rápidos das actions upload-artifact e download-artifact do GitHub, escritos em Rust e com as mesmas entradas e saídas. |
 | **Filee** | [KnifeLemon/Filee](https://github.com/KnifeLemon/Filee) | Free, open-source file converter. Convert 263 formats offline in your browser. |
 | **Fleetbase** | [fleetbase/fleetbase](https://github.com/fleetbase/fleetbase) | Sistema operacional modular open-source para gestão de frotas, entregas e supply chain. |
 | **Floci** | [floci-io/floci](https://github.com/floci-io/floci) | Emulador local de serviços AWS leve, rápido e gratuito, servindo como alternativa open-source ao LocalStack. |
